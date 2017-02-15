@@ -3,6 +3,7 @@ The famous to-do list. Here's what I'm done with, and what I still have to do fo
 DONE:
 * The thing works
 * Current conditions/forecast on the summary screen
+* Hourly information on the summary screen
 
 PRETTY MUCH DONE:
 * Adding verbosity to PyWeather
@@ -12,7 +13,7 @@ SOMEWHAT DONE:
 * Error handling across the program
 
 NOT DONE:
-* Hourly/alert information on the summary screen
+* Alert information on the summary screen (implementing will be hard :/)
 * Developing the setup script
 * Getting the detailed screens for current, hourly, and forecast information
 * Letting users configure what they see on the summary screen (e.g. disabling moonrise/moonset information, etc)
