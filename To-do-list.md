@@ -1,24 +1,22 @@
 The famous to-do list. Here's what I'm done with, and what I still have to do for PyWeather. The stuff that's incomplete is listed in it's priority.
 
-DONE:
-* The thing works
-* Current conditions/forecast on the summary screen
-* Hourly information on the summary screen
+What's done:
+* The base program
+* Adding currently/hourly/forecast info on the summary screen, and their detailed screens
 
-PRETTY MUCH DONE:
-* Adding verbosity to PyWeather
-* Getting PyWeather to parse odd city names...
+Here's what still needs to be improved:
+* Verbosity is not fully caught up with the latest features
+* Better option selecting at the input menu (clicking, numbers)
+* Getting a check for snow data
 
-SOMEWHAT DONE:
-* Error handling across the program
+What's cooking next:
+* The almanac
+* Sunrise/Sunset data (possibly on the summary screen?)
+* Config file (showing data on summary screen, verbosity)
+* Alerts (US/EU)
+* Showing radar loops (appJar)
+* History
 
-NOT DONE:
-* Alert information on the summary screen (implementing will be hard :/)
-* Developing the setup script
-* Getting the detailed screens for current, hourly, and forecast information
-* Letting users configure what they see on the summary screen (e.g. disabling moonrise/moonset information, etc)
-* Getting the detailed screens for moonrise/moonset data, almanac, historical, and hurricane data
-* Getting the detailed screens for tide data
-* Cleaning up code, and double-checking everything
-
-And that's just to push this program to 1.0. 
+Things that should be implemented after 1.0, and are slightly hard:
+* Hurricane data
+* Tide data
