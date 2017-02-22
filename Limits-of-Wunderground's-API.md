@@ -37,6 +37,7 @@ PyWeather is open source and forkable. I actually encourage you to fork PyWeathe
 If you are slightly smart, you may think, "well, why can't I sign up for multiple API keys, and use them sequentially to circumvent the limits".
 
 A) That's a really bad idea
+
 B) I condemn doing such a bad idea
 
 I'm not going to implement a way to circumvent the API limits using different API keys. PyWeather is open source, and again, forkable. Make your own version of PyWeather that circumvents their limits, but I'm not the one to blame if you get in trouble.
