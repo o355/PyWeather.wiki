@@ -5,19 +5,20 @@ What's done:
 * Adding currently/hourly/forecast info on the summary screen, and their detailed screens
 
 Here's what still needs to be improved:
-* Verbosity is not fully caught up with the latest features
-* Better option selecting at the input menu (clicking, numbers)
-* Getting a check for snow data
+* Verbosity is not fully caught up with the latest features (running)
+* Better option selecting at the input menu (clicking, numbers) (0.2.1)
+* Getting a check for snow data (0.2.1)
+* Adding a little more current data (0.2.2)
 
 What's cooking next:
-* Setup script
-* The almanac
-* Sunrise/Sunset data (possibly on the summary screen?)
-* Config file (showing data on summary screen, verbosity)
-* Alerts (US/EU)
-* Showing radar loops (appJar)
-* History
-* .exe version
+* Setup script (0.3)
+* The almanac (0.4)
+* Sunrise/Sunset data (possibly on the summary screen?) (0.5)
+* Config file (showing data on summary screen, verbosity) (0.5.1)
+* Alerts (US/EU) (0.6)
+* Showing radar loops (appJar) (0.7)
+* History (0.8)
+* .exe version (0.8.1)
 
 Things that should be implemented after 1.0, and are slightly hard:
 * Hurricane data
