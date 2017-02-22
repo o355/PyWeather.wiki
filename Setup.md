@@ -10,11 +10,8 @@ PyWeather requires a decent amount of stuff to work properly.
 
 You'll first want Python 3. PyWeather DOES NOT run on Python 2.
 
-Second, you'll need a Wunderground API key. Head over to https://www.wunderground.com/weather/api/, click Explore My Options, click on Anvil Plan, and then make sure the pricing is set to Developer. Every time you use PyWeather, it spits out a decent amount of calls (for lookups, etc), so if you plan on using PyWeather extensively, you may want to get the paid Cumulus plan (it costs $150/mo for the next level up. Yes, it's expensive...but). And no, I'm not adding the ability to get around that restriction by using different API keys every time. You go code that in yourself.
+Second, you'll need a Wunderground API key. Head over to https://www.wunderground.com/weather/api/, click Explore My Options, click on Anvil Plan, and then make sure the pricing is set to Developer. If you plan on using PyWeather frequently (aka more than 150 times a day/3 times a minute), you may want to consider getting a paid API key. (view the "Limits of Wunderground's API page" for more)
 
-If you do somehow use PyWeather around 50-60 times a day, Wunderground supplies you with "Raindrops", which act as a safety net if you manage to exceed 10 calls/minute and/or 500 calls/day. You can not hit this limit by not telling PyWeather to fetch the weather a ton of times. Wunderground gives you a nice little raindrop every week.
-
-As of the current state of PyWeather, it uses 3 calls at start, but this will obviously increase as time goes on.
 
 Alright, enough blabber. Sign up for account, do the email confirmation (fair warning, it takes a few minutes for the confirmation email to hit), and get your API key.
 
