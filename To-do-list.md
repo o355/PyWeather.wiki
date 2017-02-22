@@ -10,12 +10,14 @@ Here's what still needs to be improved:
 * Getting a check for snow data
 
 What's cooking next:
+* Setup script
 * The almanac
 * Sunrise/Sunset data (possibly on the summary screen?)
 * Config file (showing data on summary screen, verbosity)
 * Alerts (US/EU)
 * Showing radar loops (appJar)
 * History
+* .exe version
 
 Things that should be implemented after 1.0, and are slightly hard:
 * Hurricane data
