@@ -12,6 +12,7 @@ Here's what still needs to be improved:
 
 What's cooking next:
 * Setup script (0.3)
+* Updater for PyWeather in PyWeather (0.3.1)
 * The almanac (0.4)
 * Sunrise/Sunset data (possibly on the summary screen?) (0.5)
 * Config file (showing data on summary screen, verbosity) (0.5.1)
