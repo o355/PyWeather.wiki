@@ -1,4 +1,4 @@
-The famous to-do list. Here's what I'm done with, and what I still have to do for PyWeather. The stuff that's incomplete is listed in it's priority.
+The famous to-do list. Here's what I'm done with, and what I still have to do for PyWeather. The stuff that I haven't done has the version it'll get implemented in tagged with it. Organization rocks!
 
 What's done:
 * The base program
