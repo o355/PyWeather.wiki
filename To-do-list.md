@@ -18,6 +18,7 @@ What's cooking next:
 * Verbosity catch-up/bug fixing (0.5.2-0.5.3)
 * Alerts (US/EU) (0.6)
 * Verbosity catch-up/bug fixing (0.6.1-0.6.2)
+* Error codes (0.6.3)
 
 Things that will likely hit once PyWeather hits 1.0
 * Hurricane data (1.0.1)
