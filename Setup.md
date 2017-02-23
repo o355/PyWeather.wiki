@@ -4,6 +4,16 @@ You can set up PyWeather in one of two ways. Automatic (using the setup script),
 
 ## Automatic setup
 
+As of PyWeather 0.3 beta, PyWeather comes with a setup script (named setup.py), in which you can run. This setup script will basically run through...
+
+* Checking for Python 3
+* Checking for PIP (and installing it if it doesn't exist)
+* Installing necessary libraries
+* Guiding you to obtain an API key (with detailed instructions)
+* Checking your connection to make sure the geocoders/API isn't blocked
+
+All you have to do is execute the script, and it does everything for you.
+
 ## Manual setup
 
 PyWeather requires a decent amount of stuff to work properly.
