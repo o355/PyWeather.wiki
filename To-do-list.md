@@ -3,25 +3,27 @@ The famous to-do list. Here's what I'm done with, and what I still have to do fo
 What's done:
 * The base program
 * Adding currently/hourly/forecast info on the summary screen, and their detailed screens
-*
-
-Here's what still needs to be improved:
-* Verbosity is not fully caught up with the latest features (running)
-* Adding a little more current data (0.2.2)
 
 What's cooking next:
 * Setup script (0.3)
 * Updater for PyWeather in PyWeather (0.3.1)
+* Verbosity catch-up/bug fixing (0.3.2-0.3.3)
 * The almanac (0.4)
-* Sunrise/Sunset data (possibly on the summary screen?) (0.5)
-* Config file (showing data on summary screen, verbosity) (0.5.1)
-* Showing radar loops (appJar image display) (0.6)
-* History (0.7)
-* Alerts (US/EU) (0.8)
+* Sunrise/Sunset data (possibly on the summary screen?) (0.4.1)
+* Config file (showing data on summary screen, verbosity) (0.4.2)
+* Verbosity catch-up (0.4.3)
+* Bug fixing (0.4.4-0.4.5)
+* Showing radar loops (appJar image display) (0.5)
+* History (0.5.1)
+* Verbosity catch-up/bug fixing (0.5.2-0.5.3)
+* Alerts (US/EU) (0.6)
+* Verbosity catch-up/bug fixing (0.6.1-0.6.2)
 
-Things that should be implemented after 1.0, and are slightly hard:
-* Hurricane data (once I hit 1.0 it should be hurricane season)
-* Tide data (figuring out how the .json works is hard)
+Things that will likely hit once PyWeather hits 1.0
+* Hurricane data (1.0.1)
+* Tide data (1.1)
+* Satellite imagery fetch (1.2)
+* Radar/satellite imagery fetch (1.2.1)
 
 Things that may come around:
 * exe version (but...how can a user input their API key, etc)
