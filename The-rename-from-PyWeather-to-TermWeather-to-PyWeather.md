@@ -36,3 +36,7 @@ Probably not. If I will, it'll be before 1.0. So, when 1.0 drops, and this progr
 ## Will I change the name again?
 
 It's a chore going through 100+ lines of code and changing names. So, no.
+
+-- 2/27/2016 edit
+
+I decided to change the name back. Why? PyWeather just sounds better.
