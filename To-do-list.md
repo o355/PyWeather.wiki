@@ -4,9 +4,9 @@ What's done:
 * The base program
 * Adding currently/hourly/forecast info on the summary screen, and their detailed screens
 * The setup script
+* The PyWeather updater
 
 What's cooking next:
-* Updater for PyWeather in PyWeather (0.3.1)
 * Verbosity catch-up/bug fixing (0.3.2-0.3.3)
 * The almanac (0.4)
 * Sunrise/Sunset data (possibly on the summary screen?) (0.4.1)
