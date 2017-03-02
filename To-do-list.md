@@ -7,15 +7,16 @@ What's done:
 * The PyWeather updater
 
 What's cooking next:
-* Bug fixing (0.3.3)
 * The almanac (0.4)
 * Sunrise/Sunset data (possibly on the summary screen?) (0.4.1)
 * Config file (showing data on summary screen, verbosity) (0.4.2)
-* Verbosity catch-up (0.4.3)
-* Bug fixing (0.4.4-0.4.5)
+* Separate updater file, setup checks for updates (0.4.3)
+* Verbosity catch-up (0.4.4)
+* Bug fixing (0.4.5-0.4.6)
 * Showing radar loops (appJar image display) (0.5)
 * History (0.5.1)
-* Verbosity catch-up/bug fixing (0.5.2-0.5.3)
+* 10-day hourly forecast (0.5.2)
+* Verbosity catch-up/bug fixing (0.5.3-0.5.4)
 * Alerts (US/EU) (0.6)
 * Verbosity catch-up/bug fixing (0.6.1-0.6.2)
 * PWS mode (0.7)
@@ -29,6 +30,4 @@ Things that will likely hit once PyWeather hits 1.0
 * Tide data (1.1)
 * Satellite imagery fetch (1.2)
 * Radar/satellite imagery fetch (1.2.1)
-
-Things that may come around:
-* exe version (but...how can a user input their API key, etc)
+* Quick weather (showing the weather in a quick/fast way) (1.3)
