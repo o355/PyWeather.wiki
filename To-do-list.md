@@ -7,7 +7,7 @@ What's done:
 * The PyWeather updater
 
 What's cooking next:
-* Verbosity catch-up/bug fixing (0.3.2-0.3.3)
+* Bug fixing (0.3.3)
 * The almanac (0.4)
 * Sunrise/Sunset data (possibly on the summary screen?) (0.4.1)
 * Config file (showing data on summary screen, verbosity) (0.4.2)
