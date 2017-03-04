@@ -8,11 +8,11 @@ What's done:
 
 What's cooking next:
 * The almanac (0.4)
-* Sunrise/Sunset data (possibly on the summary screen?) (0.4.1)
-* Config file (showing data on summary screen, verbosity) (0.4.2)
-* Separate updater file, setup checks for updates (0.4.3)
-* Verbosity catch-up (0.4.4)
-* Bug fixing (0.4.5-0.4.6)
+* Sunrise/Sunset data (possibly on the summary screen?) (0.4)
+* Config file (showing data on summary screen, verbosity) (0.4)
+* Separate updater file, setup checks for updates (0.4)
+* Verbosity catch-up (0.4)
+* Bug fixing (0.4.1-0.4.2)
 * Showing radar loops (appJar image display) (0.5)
 * History (0.5.1)
 * 10-day hourly forecast (0.5.2)
