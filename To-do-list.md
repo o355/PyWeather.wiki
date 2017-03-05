@@ -12,6 +12,7 @@ What's cooking next:
 * Config file (showing data on summary screen, verbosity) (0.4)
 * Separate updater file, setup checks for updates (0.4)
 * API call efficiency (0.4.1)
+* Almanac on summary (controlled with the config)
 * Setting up config from setup.py (0.4.2)
 * Verbosity catch-up (0.4.3)
 * Bug fixing (0.4.4-0.4.5)
