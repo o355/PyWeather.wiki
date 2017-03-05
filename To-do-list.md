@@ -5,14 +5,14 @@ What's done:
 * Adding currently/hourly/forecast info on the summary screen, and their detailed screens
 * The setup script
 * The PyWeather updater
+* The almanac
+* Sunrise/Sunset data, Moonrise/moonset data
+* Config file
 
 What's cooking next:
-* The almanac (0.4)
-* Sunrise/Sunset data (possibly on the summary screen?) (0.4)
-* Config file (showing data on summary screen, verbosity) (0.4)
-* Separate updater file, setup checks for updates (0.4)
 * API call efficiency (0.4.1)
-* Almanac on summary (controlled with the config)
+* Almanac on summary (controlled with the config) (0.4.1)
+* "Press enter to continue" on all exits (0.4.1)
 * Setting up config from setup.py (0.4.2)
 * Verbosity catch-up (0.4.3)
 * Bug fixing (0.4.4-0.4.5)
