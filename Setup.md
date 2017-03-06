@@ -20,6 +20,10 @@ PyWeather requires a decent amount of stuff to work properly.
 
 You'll first want Python 3. PyWeather DOES NOT run on Python 2.
 
+First, download PyWeather. You can download it using the ZIP file on the releases screen, extract it, you get it. Or, if you're on Linux...
+
+`git clone https://github.com/o355/pyweather.git --depth=1`
+
 Second, you'll need a Wunderground API key. Head over to https://www.wunderground.com/weather/api/, click Explore My Options, click on Anvil Plan, and then make sure the pricing is set to Developer. If you plan on using PyWeather frequently (aka more than 150 times a day/3 times a minute), you may want to consider getting a paid API key. (view the "Limits of Wunderground's API page" for more)
 
 
@@ -36,15 +40,15 @@ pip install geopy
 pip install geocoder
 ```
 
-Windows users: If you're having trouble getting PIP to work in a command prompt, make sure that Python is loaded up in your PATH, or use this helpful link: http://bfy.tw/A7MI
+Windows users: If you're having trouble getting PIP to work in a command prompt, make sure that Python is loaded up in your PATH. When you installed Python, there should of been an option to add Python to your PATH. Or use this helpful link: http://bfy.tw/A7MI. Or, get Linux.
 
 Raspberry Pi users: Make sure you use `pip3 install` instead.
 
 Alright, now that you have all those libraries, finally, FIRE UP PYWEATHER!
 
-(Windows users, for the love of the Python gods, PLEASE PLEASE PLEASE PUT PYTHON IN YOUR PATH! This link should help you out with that: http://bfy.tw/A7MN)
+(Windows users, for the love of the Python gods, PLEASE PLEASE PLEASE PUT PYTHON IN YOUR PATH! Again, if you didn't add it to your PATH when you installed Python, this link should help you out with that: http://bfy.tw/A7MN. Or, better yet, install Linux!)
 
 Double click PyWeather. In a Linux terminal?
 `python3 pyweather.py`
 
-Input your location, and shabam! You did it! PyWeather is set up and ready to rumble. Make sure you check back on GitHub often as I do push updates to PyWeather that adds new features and may remove/add stability (at least for the time being)
+Input your location, and shabam! You did it! PyWeather is set up and ready to rumble. Make sure you check back on GitHub often as I do push updates to PyWeather that adds new features and may remove/add stability (at least for the time being).
