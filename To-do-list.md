@@ -8,20 +8,19 @@ What's done:
 * The almanac
 * Sunrise/Sunset data, Moonrise/moonset data
 * Config file
+* Key backups
+* Separate updater
 
-What's cooking next:
-* API call efficiency (0.4.1)
-* Almanac on summary (controlled with the config) (0.4.1)
-* "Press enter to continue" on all exits (0.4.1)
-* Setting up config from setup.py (0.4.2)
-* Verbosity catch-up (0.4.3)
-* Bug fixing (0.4.4-0.4.5)
+What's currently cooking:
+* Removing if verbosity == True
+
+Next up:
 * History (0.5)
 * 10-day hourly forecast (0.5)
 * Verbosity catch-up/bug fixing (0.5.1-0.5.3)
 * Alerts (US/EU) (0.6)
 * PWS mode (0.6)
-* ANSI icons (0.6)
+* Unicode icons (0.6)
 * Verbosity catch-up/bug fixing (0.6.1-0.6.3)
 
 Things that will likely hit once PyWeather hits 1.0
@@ -31,3 +30,5 @@ Things that will likely hit once PyWeather hits 1.0
 * Radar/satellite imagery fetch (1.2.1)
 * Showing radar loops (appJar image display) (1.3)
 * Quick weather (showing the weather in a quick/fast way) (1.4)
+
+You can usually find more detail for upcoming releases in the changelog.md file.
