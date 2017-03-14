@@ -11,6 +11,7 @@ As of PyWeather 0.3 beta, PyWeather comes with a setup script (named setup.py), 
 * Installing necessary libraries
 * Guiding you to obtain an API key (with detailed instructions)
 * Checking your connection to make sure the geocoders/API isn't blocked
+* Going through configuration options that are available
 
 All you have to do is execute the script, and it does everything for you. The setup script will ask some questions, but it's a much easier setup versus doing it manually.
 
