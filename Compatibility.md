@@ -12,5 +12,5 @@ If you want to report that an OS is compatible with PyWeather (linux distro, etc
 * Debian 8.7
 
 ## Incompatible with...
-* Termux for Android (tested with a LG G2 Verizon on CyanogenMod 13. Gets stuck on fetching the API, even though the phone has an internet connection. I'm going to remove the safety nets and see what truly happens)
+* Termux for Android (requesting the API returns a HTTP Error 400, even though the phone has an internet connection)
 * FreeNAS (no known way to get Python 3 on FreeNAS 9.10, maybe FreeNAS 10 will get Python 3)
