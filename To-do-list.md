@@ -10,18 +10,16 @@ What's done:
 * Config file
 * Key backups
 * Separate updater
+* History
+* 10-day hourly forecast
 
 What's currently cooking:
 * Removing if verbosity == True
 
 Next up:
-* History (0.5)
-* 10-day hourly forecast (0.5)
-* Verbosity catch-up/bug fixing (0.5.1-0.5.3)
 * Alerts (US/EU) (0.6)
 * PWS mode (0.6)
 * Unicode icons (0.6)
-* Verbosity catch-up/bug fixing (0.6.1-0.6.3)
 
 Things that will likely hit once PyWeather hits 1.0
 * Hurricane data (1.0.1)
