@@ -65,6 +65,4 @@ If you'd like to configure some options, go ahead and modify the config.ini file
 
 Oh, and don't worry. The .ini file won't harm your computer! I chose to use an .ini file, as they're the easiest to implement into Python 3.
 
-Input your location, and shabam! You did it! PyWeather is set up and ready to rumble. Make sure you check back on GitHub often as I do push updates to PyWeather that adds new features and may remove/add stability (at least for the time being). Using the PyWeather update is the native way, but you can also use `git pull`, if you use Git. There is one HUGE downside to that, being that if you make configuration file changes, you'll end up needing to do `git stash`, removing your config changes.
-
-I will eventually be removing config.ini from GitHub, and having users create a config file through a script, probably in later versions.
+Input your location, and shabam! You did it! PyWeather is set up and ready to rumble. Make sure you check back on GitHub often as I do push updates to PyWeather that adds new features and may remove/add stability (at least for the time being). Using the PyWeather update is the native way, but you can also use `git pull` to update from Git. It should work without using `git stash`. I think I confused it with `git fetch`, in which, yes, you will have to do `git stash`.
