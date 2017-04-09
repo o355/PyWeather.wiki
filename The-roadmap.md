@@ -6,13 +6,14 @@ The initial implementation. It's the stage where I get whatever I think of coded
 
 There's still lots left to do, as I constantly create new ideas for PyWeather. At this stage, here's a few of the big things I'd like to get implemented into PyWeather.
 
-* Alerts information
-* Radar/satellite loops (using gif files)
-* PWS mode (for displaying information from a Personal Weather Station)
-* "Quick Weather", basically a slow-typing weather summary
-* Hurricane/tide data
+* Alerts information - Coming in 0.6 beta
+* Radar/satellite loops (using gif files) - Coming in 0.6 beta
+* Configuration script - Coming in 0.6 beta (or 0.6.1)
+* PWS mode (for displaying information from a Personal Weather Station) - Coming in 0.7 beta
+* Hurricane/tide data - Coming in 0.7 beta
+* "Quick Weather", basically a slow-typing weather summary - Coming in 0.8 beta
 
-This should all be implemented in the next few betas, along with some other features. I'd expect this stage of PyWeather to cap off at the end of Summer 2017, and around version 0.8 beta.
+This should all be implemented in the next few betas, along with some other features. I'd expect this stage of PyWeather to cap off at the end of Summer 2017, but time will only tell.
 
 ## The cleanup phase
 For a solid month or two, I'll be working on cleaning up code, and finding some more efficient/clean ways to do what PyWeather does. I've started to do some cleanup, but it'll mainly happen after the initial implementation. After a code-cleanup, PyWeather will reach version 1.0, and should cap off towards the end of 2017.
