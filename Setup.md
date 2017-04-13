@@ -18,8 +18,11 @@ All you have to do is execute the script, and it does everything for you. The se
 On Linux, if you already have pip installed, I'd recommend installing necessary libraries before running the setup script. If you want the setup script to install libraries for you, you'll most likely need to run the setup script as root.
 
 The commands to install the necessary libraries are:
+
 `sudo pip3 install colorama`
+
 `sudo pip3 install geopy`
+
 `sudo pip3 install geocoder`
 
 Running the pip install commands as sudo ensures that the libraries are installed.
