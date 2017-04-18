@@ -15,17 +15,11 @@ As of PyWeather 0.3 beta, PyWeather comes with a setup script (named setup.py), 
 
 All you have to do is execute the script, and it does everything for you. The setup script will ask some questions, but it's a much easier setup versus doing it manually.
 
-On Linux, if you already have pip installed, I'd recommend installing necessary libraries before running the setup script. If you want the setup script to install libraries for you, you'll most likely need to run the setup script as root.
+Sometimes, the setup file will tend to fail on the installation of geocoder. See this asciinema: https://asciinema.org/a/af4aaobdn8pze3apej979vh7r for an example.
 
-The commands to install the necessary libraries are:
+0.5.2 beta will have a way (with user discretion, of course) to execute a command that does `sudo chown -R username /usr/local/bin/geocode`, with username getting an %s for a username variable. This occurs on one of my home servers (as you clearly see by the video) running Ubuntu 16.04, so this might not be a one shot solution.
 
-`sudo pip3 install colorama`
-
-`sudo pip3 install geopy`
-
-`sudo pip3 install geocoder`
-
-Running the pip install commands as sudo ensures that the libraries are installed.
+If the install does end up failing, and you're on 0.5.1 beta and under, do Control+C on the script, and then you should do `sudo chown -R username /usr/local/bin/geocode`, where username is the username of your UNIX username.
 
 ## Manual setup
 
