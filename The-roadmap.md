@@ -13,13 +13,30 @@ There's still lots left to do, as I constantly create new ideas for PyWeather. A
 * Hurricane/tide data - Coming in 0.7 beta
 * "Quick Weather", basically a slow-typing weather summary - Coming in 0.8 beta
 
-This should all be implemented in the next few betas, along with some other features. I'd expect this stage of PyWeather to cap off at the end of Summer 2017, but time will only tell.
+This should all be implemented in the next few betas, along with some other features. This stage should cap off at the end of August 2017, but that's really a rough estimate.
 
 ## The cleanup phase
-For a solid month or two, I'll be working on cleaning up code, and finding some more efficient/clean ways to do what PyWeather does. I've started to do some cleanup, but it'll mainly happen after the initial implementation. After a code-cleanup, PyWeather will reach version 1.0, and should cap off towards the end of 2017.
+For a solid month or two, I'll be working on cleaning up code, and finding some more efficient/clean ways to do what PyWeather does. I've started to do some cleanup, but it'll mainly happen after the initial implementation. This basically entails doing two things:
+* Cleaning up all multi-line prints.
+* Making sure all scripts have code that doesn't exceed 79 characters.
+
+This should cap off by the end of 2017. At that point, 1.0 would get released.
 
 ## Working towards more efficient means of coding
-Past the cleanup phase, I'd like to explore new areas of Python, object-oriented programming (something like http://www.python-course.eu/object_oriented_programming.php), that kind of stuff. Basically, whole rewrites of PyWeather, and experimenting with drastically new ways of coding. This entire phase should last well into mid-2018, in which at this point, I'm likely to switch over to front-end coding. Speaking of that...
+Past the cleanup phase, I'd like to explore new areas of Python, object-oriented programming (something like http://www.python-course.eu/object_oriented_programming.php), that kind of stuff. 
+
+I'd probably make a whole new OOP branch for PyWeather (to keep the main branch in-tact). Doing OOP would hopefully entail doing something like:
+
+```import pyweather_oop
+currentforecast = pyweather_oop.currentforecast
+print(currentforecast.tempf)```
+
+And even more challenging:
+```import pyweather_oop
+dailyforecast = pyweather_oop.currentforecast(day=2)
+print(dailyforecast.conditions)```
+
+This would be pretty experimental, and I would do this at my own discretion.
 
 ## Implementing a good front-end
 I'm starting to set sights past 2018 on doing front-end coding, basically interfacing my existing Python code for PyWeather with a pretty GUI, or front end. Be it a website, app, whatever, I'd like to explore implementing front-ends. This phase should end up lasting well into 2019.
