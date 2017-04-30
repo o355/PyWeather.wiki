@@ -13,7 +13,7 @@ If you want to report that an OS is compatible with PyWeather (linux distro, etc
 * Raspbian 8 (Works great, use pip3 for PIP installs)
 
 ## Incompatible with...
-* Termux for Android (on a LG G2 running CM 13) (requesting the API returns a HTTP Error 400, even though the phone has an internet connection)
+* Termux for Android (PyWeather 0.5.1 and older, needs to be retested on 0.5.2 now that PW uses `requests`)
 * FreeNAS 9.10 (no known way to get Python 3 on FreeNAS 9.10)
 * Debian 6.0.10 on PPC (Python 3 might be available, but PIP on the other hand...)
-* Most Python interpreters on mobile, they usually don't have all the available libraries, not to mention PIP. Termux has it all, it just runs into a 400 Error when connecting to the internet
+* Most Python interpreters on mobile, they usually don't have all the available libraries, not to mention PIP for installing extra libraries.
