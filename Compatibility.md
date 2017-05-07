@@ -2,18 +2,25 @@ PyWeather _should_ work anywhere a Python 3 shell, and 3 PIP libraries can run. 
 
 Here's where PyWeather works, and doesn't work, based on my testing, along with a little note. Of course, this is a non-comprehensive list of OSes that work with PyWeather, and there are hundreds of OSes that will work with PyWeather that aren't on this list.
 
-If you want to report that an OS is compatible with PyWeather (linux distro, etc), report an issue.
+If you want to report that an OS is compatible, or incompatible with PyWeather, please report an issue, along with some testing notes.
 
 ## Compatible with...
-* Windows 8.1 (Works great)
-* Windows 10 Pro (Works great)
-* Ubuntu Server 16.04 LTS (Works great, use pip3 for PIP installs)
-* Kubuntu 16.10 (Works great, use pip3 for PIP installs)
-* Debian 8.7 (Works great, use pip3 for PIP installs)
-* Raspbian 8 (Works great, use pip3 for PIP installs)
+* Windows 8.1 - No issues.
+* Windows 10 - No issues.
+* Ubuntu 16.04 LTS (and any derivatives, e.g. Kubuntu, Lubuntu) - No issues.
+* Ubuntu 16.10 (and any derivatives, e.g. Kubuntu, Lubuntu) - No issues.
+* Debian 8.7 (and likely other 8.x versions) - No issues.
+* Raspbian 8 - No issues.
+* Termux for Android - Works with PyWeather 0.5.2 beta and above. Before starting the setup script, you'll have to install `requests` manually, using `pip install requests`. Otherwise, rounding doesn't work in Termux. I'll eventually try and troubleshoot the issue.
+
+## In theory, PyWeather should work with...
+* FreeNAS 11 - See http://doc.freenas.org/11/intro.html#new-features-in-release. (I'll do official testing once stable FreeNAS 11 is out, so I can upgrade my NAS.
+* Recent FreeBSD versions
+* Recent Fedora/CentOS versions
 
 ## Incompatible with...
-* Termux for Android (PyWeather 0.5.1 and older, needs to be retested on 0.5.2 now that PW uses `requests`)
-* FreeNAS 9.10 (no known way to get Python 3 on FreeNAS 9.10)
-* Debian 6.0.10 on PPC (Python 3 might be available, but PIP on the other hand...)
+* Termux for Android - PyWeather 0.5.1 beta and older refuse to work.
+* FreeNAS 9.10 - I don't know of a way to get Python 3 on FreeNAS, and I'm not about to put my home NAS at risk of data loss from experimentation.
+* Debian 6.0.10 on PPC - Yes, I have a PPC machine. Python 3/pip3 probably aren't available.
 * Most Python interpreters on mobile, they usually don't have all the available libraries, not to mention PIP for installing extra libraries.
+* Windows 10 S - Won't work unless someone puts Python in the Windows Store. Doubtful, however.
