@@ -1,6 +1,6 @@
-A few known issues are present in PyWeather. These issues are here, as they're known. Duh!
+A few known issues are present in PyWeather. These issues are here, as they're known.
 
-Some of these known issues are intentional, or can't be fixed (API issue, etc.)
+If you're reporting an issue, make sure that the issue you're reporting isn't here.
 
 ## PyWeather options not being selectable by words
 Affects PyWeather 0.2 beta and above
@@ -22,3 +22,15 @@ Affects PyWeather 0.2 beta - PyWeather 0.5.1 beta
 When doing normal PIP installs, some libraries tend to fail to install on some platforms.
 
 This was solved by adding a fallback method to installing with sudo. 90% of the time, these installer errors are caused by bad permissions.
+
+## PyWeather can't boot when key validation is off
+Affects PyWeather 0.5.2 beta
+
+If key validation was turned off, PyWeather wouldn't boot up. This was fixed in PyWeather 0.5.2.1 beta.
+
+## Some data fields may show odd entries, like "-999", or "None"
+Generally affects all versions of PyWeather
+
+This is an issue with Wunderground's API. I've continued to try and improve these checks. With testing in US locations, PyWeather 0.5 beta and above have solid checks for invalid data.
+
+However, these checks can't possibly check for every possible bit of invalid data. If you come across a bad check, please, please report the bug. In the bug report, please also report the location you inputted for the bug to come up. Make sure that you don't post a location any more detailed than "City, State, Country", unless ABSOLUTELY necessary.
