@@ -3,7 +3,7 @@ A few known issues are present in PyWeather. These issues are here, as they're k
 If you're reporting an issue, make sure that the issue you're reporting isn't here.
 
 ## PyWeather options not being selectable by words
-Affects PyWeather 0.2 beta and above
+Affects PyWeather 0.2 beta - PyWeather 0.5.2.1 beta
 
 I can't get elifs for about 20 possible word combos. As such, I'm unsupporting this feature in 0.6 beta.
 
