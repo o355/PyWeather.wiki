@@ -8,9 +8,7 @@ For those wanting a more detailed, and less error-prone way to set up PyWeather,
 To run PyWeather, you'll need a system with Python 3 installed, and the ability to install libraries with pip. Nearly every Python setup should be able to do this.
 
 **Windows users: It's important that you add Python to your PATH. To test if Python is in your PATH, try running this command:
-
 `pip`.
-
 If you see something, Python is in your PATH. Otherwise, reinstall Python, and be sure to select the option to add Python to your PATH.**
 
 At this point, if you plan on using PyWeather's automatic setup, you can stop here. If you plan on going the manual way, or would rather have all your libraries installed first, here are the necessary commands to perform the installs of necessary libraries:
