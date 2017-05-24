@@ -34,11 +34,11 @@ PyWeather has two setup methods. Going the manual way, or going the not-so-manua
 ## Automatic Setup
 PyWeather has an automatic setup script, that does most the hard work for you (including the installation of libraries).
 
-**Termux users: You'll most likely have to use the command `pip install requests` before launching PyWeather Setup, as you'll run into an error early in the program. Error checking for the requests package should arrive in 0.6.1 beta.
+**Termux users: You'll most likely have to use the command `pip install requests` before launching PyWeather Setup, as you'll run into an error early in the program. Error checking for the requests package should arrive in 0.6.1 beta.**
 
 To launch the script, you can either double-click, or run `python3 setup.py` in the base directory of PyWeather in a command prompt.
 
-**For people running unusual Python setups: If `python3` doesn't work, try using `python` instead. If you run into an error, post the traceback as an issue.
+**For people running unusual Python setups: If `python3` doesn't work, try using `python` instead. If you run into an error, post the traceback as an issue.**
 
 After that, PyWeather Setup guides you through obtaining an API key, configuring PyWeather, and doing all that fun stuff.
 
