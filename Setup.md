@@ -19,7 +19,8 @@ At this point, if you plan on using PyWeather's automatic setup, you can stop he
 pip3 install geopy
 pip3 install geocoder
 pip3 install requests
-pip3 install configparser```
+pip3 install configparser
+```
 
 If you somehow get an error when installing these packages (especially on Linux), you may want to prefix `sudo -H` when installing these libraries. An error that would require the usage of prefixing `sudo -H` usually happens on Python versions less than `3.5`.
 
