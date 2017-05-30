@@ -1,6 +1,13 @@
-A few known issues are present in PyWeather. These issues are here, as they're known.
+A lot of known issues are present in PyWeather. These issues are here, as they're known.
 
 If you're reporting an issue, make sure that the issue you're reporting isn't here.
+
+## PyWeather's Git update option failing
+Affects PyWeather 0.5.2 beta - PyWeather 0.6.0.1 beta
+
+The Git updater was always experimental, and was bound to fail. There are a string of bugs in the Git updater, spanning from 0.5.2 to 0.6.0.1. A solid fix will be implemented in 0.6.1 beta.
+
+Since 0.6 beta and above requires using configupdate.py to 100% update PyWeather, users on 0.6 and 0.6.0.1 will need to execute this script manually.
 
 ## PyWeather options not being selectable by words
 Affects PyWeather 0.2 beta - PyWeather 0.5.2.1 beta
