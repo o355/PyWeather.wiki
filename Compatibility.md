@@ -5,12 +5,12 @@ Here's where PyWeather works, and doesn't work, based on my testing, along with 
 If you want to report that an OS is compatible, or incompatible with PyWeather, please report an issue, along with some testing notes.
 
 ## Compatible with...
-* Windows 8.1 - No issues.
-* Windows 10 - No issues.
-* Ubuntu 16.04 LTS (and any derivatives, e.g. Kubuntu, Lubuntu) - No issues.
-* Ubuntu 16.10 (and any derivatives, e.g. Kubuntu, Lubuntu) - No issues.
-* Debian 8.7 (and likely other 8.x versions) - No issues.
-* Raspbian 8 - No issues.
+* Windows 8.1 - No issues. Normal installs work.
+* Windows 10 - No issues. Normal installs work.
+* Ubuntu 16.04 LTS (and any derivatives, e.g. Kubuntu, Lubuntu) - No issues. Normal installs work.
+* Ubuntu 16.10 (and any derivatives, e.g. Kubuntu, Lubuntu) - No issues. Normal installs work.
+* Debian 8.7 (and likely other 8.x versions) - No issues. Normal installs work.
+* Raspbian 8 - No issues. Normal installs work.
 * Termux for Android - Works with PyWeather 0.5.2 beta and above. Before starting the setup script, you'll have to install `requests` manually, using `pip install requests`. Otherwise, rounding doesn't work in Termux. I'll eventually try and troubleshoot the issue.
 * FreeNAS 11 - Tested on 0.6.0.1, works 100%. You have to manually install pip with `wget https://bootstrap.pypa.io/get-pip.py`, then `python3 get-pip.py`, but it works like normal.
 
