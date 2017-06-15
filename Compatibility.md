@@ -1,4 +1,4 @@
-PyWeather _should_ work anywhere a Python 3 shell, and 3 PIP libraries can run. _**Should.**_
+PyWeather _should_ work on any OS where a Python 3 shell, and 3 PIP libraries can run. _**Should.**_
 
 Here's where PyWeather works, and doesn't work, based on my testing, along with a little note. Of course, this is a non-comprehensive list of OSes that work with PyWeather, and there are hundreds of OSes that will work with PyWeather that aren't on this list.
 
