@@ -12,10 +12,9 @@ If you want to report that an OS is compatible, or incompatible with PyWeather, 
 * Debian 8.7 (and likely other 8.x versions) - No issues.
 * Raspbian 8 - No issues.
 * Termux for Android - Works with PyWeather 0.5.2 beta and above. Before starting the setup script, you'll have to install `requests` manually, using `pip install requests`. Otherwise, rounding doesn't work in Termux. I'll eventually try and troubleshoot the issue.
+* FreeNAS 11 - Tested on 0.6.0.1, works 100%. You have to manually install pip with `wget https://bootstrap.pypa.io/get-pip.py`, then `python3 get-pip.py`, but it works like normal.
 
 ## In theory, PyWeather should work with...
-* FreeNAS 11 - See http://doc.freenas.org/11/intro.html#new-features-in-release. (I'll do official testing once stable FreeNAS 11 is out, so I can upgrade my NAS.
-* Recent FreeBSD versions
 * Recent Fedora/CentOS versions
 * Windows 10 S - There is a Python 3.3 environment available in the Windows Store, maybe, just maybe you could install the necessary libraries, and actually get PyWeather working. 
 
