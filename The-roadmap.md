@@ -40,12 +40,17 @@ Past the cleanup phase, I'd like to explore object-oriented programming, by usin
 My first shot at doing this would be command line arguments. I could just as well easily use existing code to help me here. Examples include:
 
 `$ pyweather setup` - Sets up PyWeather
+
 `$ pyweather` - Gives the summary screen we all know and love (would include alerts, currently, hourly, forecast, and sunset/sunrise
+
 `$ pyweather -c` - Gives current weather (in detailed form)
+
 `$ pyweather -c -l "New York City"` - Gives current weather for New York City
 
 More challenging concepts include:
+
 `$ pyweather -ahc` - Gives alerts, hourly, and current weather in non-detailed form
+
 `$ pyweather -ahc -d -l "New York City"` - Gives alerts, hourly, and current weather in detailed form for New York City
 
 Data types that would be included would go as follows:
@@ -63,32 +68,33 @@ Following doing command-line PyWeather, I'd like to see about coding PyWeather a
 
 Print the current temperature for NYC, in this example, it's 50 degrees:
 
-```import pyweather_oop
-currentforecast = pyweather_oop.currentforecast(1234abcd, "New York City")
-print(currentforecast.tempf)```
+`import pyweather_oop`
+`currentforecast = pyweather_oop.currentforecast(1234abcd, "New York City")`
+`print(currentforecast.tempf)`
 
 `>>> 50`
 
 And even more challenging. Do this (where high temp is 70, low temp is 30, conditions are sunny):
-```import pyweather_oop
-dailyforecast = pyweather_oop.currentforecast(1234abcd, "New York City", day=2)
-print(dailyforecast.hightempf)
-print(dailyforecast.lowtempf)
-print(dailyforecast.conditions)```
 
-```>>> 70
->>> 30
->>> "Sunny"```
+`import pyweather_oop`
+`dailyforecast = pyweather_oop.currentforecast(1234abcd, "New York City", day=2)`
+`print(dailyforecast.hightempf)`
+`print(dailyforecast.lowtempf)`
+`print(dailyforecast.conditions)`
+
+`>>> 70`
+`>>> 30`
+`>>> "Sunny"`
 
 Another challenging example, city is NYC, there are 3 alerts.
 
-```import pyweather_oop
-alerts = pyweather_oop.alerts(1234abcd, "New York City")
-alertcount = alerts.alertcounter(int) <-- Potentially user-specifiable var type
-for x in range(0, alertcount):
-print(alerts.title(x)) <-- Where x is alert counter```
+`import pyweather_oop`
+`alerts = pyweather_oop.alerts(1234abcd, "New York City")`
+`alertcount = alerts.alertcounter(int) <-- Potentially user-specifiable var type`
+`for x in range(0, alertcount):`
+`print(alerts.title(x)) <-- Where x is alert counter`
 
-```>>> "Example Alert 1"
->>> "Example Alert 2"
->>> "Example Alert 3"```
+`>>> "Example Alert 1"`
+`>>> "Example Alert 2"`
+`>>> "Example Alert 3"`
 
