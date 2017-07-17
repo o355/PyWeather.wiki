@@ -41,3 +41,10 @@ Generally affects all versions of PyWeather
 This is an issue with Wunderground's API. I've continued to try and improve these checks. With testing in US locations, PyWeather 0.5 beta and above have solid checks for invalid data.
 
 However, these checks can't possibly check for every possible bit of invalid data. If you come across a bad check, please, please report the bug. In the bug report, please also report the location you inputted for the bug to come up. Make sure that you don't post a location any more detailed than "City, State, Country", unless ABSOLUTELY necessary.
+
+## SSL errors with the geolocator
+Affects PyWeather 0.2 beta to PyWeather 0.6.0.1 beta on Mac OS X (10.12.5 confirmed, right now)
+
+This is an issue that I came across on OS X 10.12.5, in which the geolocator had an SSL error each time. I can't 100% confirm this widespread, but seems to be confined to OS X-only.
+
+PyWeather 0.6.1 will force the geolocator to use HTTP, but PyWeather 0.6.2 will let users decide if they want to use HTTP or HTTPS. 
