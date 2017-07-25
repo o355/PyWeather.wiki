@@ -1,8 +1,12 @@
-PyWeather _should_ work on any OS where a Python 3 shell, and 3 PIP libraries can run. _**Should.**_
+PyWeather can run on a variety of operating systems, and in theory, will work on any OS where 3 PIP libaries and Python 3 can be run on.
 
-Here's where PyWeather works, and doesn't work, based on my testing, along with a little note. Of course, this is a non-comprehensive list of OSes that work with PyWeather, and there are hundreds of OSes that will work with PyWeather that aren't on this list.
+## A quick note
+This list does not specifically denote which OSes PyWeather works on. The OSes listed below are the OSes I can verify that PyWeather works on.
 
-If you want to report that an OS is compatible, or incompatible with PyWeather, please report an issue, along with some testing notes.
+However, it is important to note that PyWeather may not work on some OSes, due to character issues, and other things of the like.
+
+## Report an OS compatible (or incompatible)
+Report an issue, with proof that PyWeather works on it. If an error occurs, make sure to show the error that occurred.
 
 ## Compatible with...
 * Windows 8.1 - No issues. Normal installs work.
@@ -19,4 +23,5 @@ If you want to report that an OS is compatible, or incompatible with PyWeather, 
 * FreeNAS 9.10 - Python 3 not available by default, and pkg seems to not be working.
 * Debian 6.0.10 on PPC - Don't ask why this is here. Python 3/pip3 probably aren't available.
 * DD-WRT/OpenWRT/Tomato-based routers - You can install Entware, a package manager for embedded devices, but Python 3 is not available.
+* Pi-Top OS Polaris - You'll need to do a find and replace on the degree symbols. LXTerminal by default can show degree symbols, but Pi-Top OS removes this feature.
 * Most Python interpreters on mobile, they usually don't have all the available libraries, not to mention PIP for installing extra libraries.
