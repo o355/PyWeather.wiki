@@ -43,7 +43,7 @@ Back up your API key into a separate file for later reference. Delete your PyWea
 
 ## Specific version updating notes
 
-## When updating to PyWeather 0.6.1 beta from PyWeather 0.6/0.6.0.1 beta
+### When updating to PyWeather 0.6.1 beta from PyWeather 0.6/0.6.0.1 beta
 You will need to perform an extra step to update to 0.6.1 beta.
 
 Make sure you modify the file updater/versioninfo.txt, so that it shows `0.6 beta` or `0.6.0.1 beta` on one line. I forgot to gitignore this file, so it ended up in a release. 
