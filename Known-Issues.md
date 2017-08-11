@@ -46,3 +46,8 @@ However, these checks can't possibly check for every possible bit of invalid dat
 Affects PyWeather 0.2 beta to PyWeather 0.6.0.1 beta on some platforms
 
 For some reason, geopy doesn't like some platforms, and using HTTPS. PyWeather 0.6.1 has a temporary workaround, with an HTTP/HTTPS version. PyWeather 0.6.2 beta will solve this issue, by adding better error detection for SSL issues, and letting users decide the scheme they want to use.
+
+## PyWeather's radar cache not properly clearing out
+Affects PyWeather 0.6.1 beta
+
+The cache isn't properly cleared out in 0.6.1 beta. This only leads to an error when fetching radar data for a zoom level after a cache clear, but on a second try, radar data is fetched. This issue has been fixed, and is in the 0.6.2 beta release.
