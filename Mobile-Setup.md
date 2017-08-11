@@ -16,7 +16,7 @@ Then, perform these commands:
 ```
 git clone https://github.com/o355/pyweather.git
 cd pyweather
-git checkout 0.6.0.1-beta (don't do this command if you want indev code)
+git checkout 0.6.1-beta (don't do this command if you want indev code)
 ```
 
 Finally, run `python setup.py` to run PyWeather setup. Termux's Python doesn't want to round numbers, which is odd. I may release a fix eventually.
