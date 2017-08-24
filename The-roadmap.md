@@ -30,6 +30,8 @@ I estimate for these features to be completed in January 2018, but this estimate
 ## The cleanup phase - Should be completed in February/March 2018
 Following the extra stuff phase, I'll be cleaning up my code. This basically means using PyCharm to fix up messy code, and conforming to PEP 8 standards.
 
+I'll also get around to changing all logger.warn statements to logger.warning, since logger.warn is getting depreciated, eventually.
+
 After this, PyWeather 1.0 is released.
 
 ## Constant updates - Past early-2018
