@@ -13,14 +13,14 @@ If you see something, Python is in your PATH. Otherwise, reinstall Python, and b
 
 At this point, if you plan on using PyWeather's automatic setup, you can stop here. If you plan on going the manual way, or would rather have all your libraries installed first, here are the necessary commands to perform the installs of necessary libraries:
 
-```pip3 install colorama
+```
+pip3 install colorama
 pip3 install geopy
-pip3 install geocoder
 pip3 install requests
-pip3 install configparser
 ```
 
-If you somehow get an error when installing these packages (especially on Linux), you may want to prefix `sudo -H` when installing these libraries. An error that would require the usage of prefixing `sudo -H` usually happens on Python versions less than `3.5`.
+If you get a permissions error when installing these packages, try setting the permissions for the entire Python libraries folder (1 folder up from what's displayed) so that you own it. Linux users can use this command:
+`sudo chmod -R yourusername /folder/path/displayed/`
 
 If the `pip3` command doesn't work for you, try using `pip` instead. Some odd Python setups replace `pip3` with `pip`, something that annoys me.
 
