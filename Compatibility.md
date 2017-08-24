@@ -19,6 +19,7 @@ Report an issue, with proof that PyWeather works on it. If an error occurs, make
 
 ## Somewhat compatible with...
 * Termux for Android (versions 0.5.2 beta and above) - The updater doesn't work properly, and some variables aren't properly rounded. I am not planning to fix this, as it's an issue with Termux's Python environment, and I'm not going to specifically adapt PyWeather to Termux.
+* IDLE for Python 3 - @creepersbane reported that IDLE didn't allow the installation of geopy. Use IDLE at your own risk, since PyWeather was developed to be used in a shell.
 
 ## Incompatible with...
 * Termux for Android (versions 0.5.1 and below) - Spits out a ton of HTTP errors.
