@@ -23,10 +23,11 @@ The initial implementation spans versions 0.2 beta to 0.6.2 beta, and has so far
 Once all the initial features are coded in, I'll begin to code in extra stuff that I wanted to code into PyWeather. At this point, the list looks like such:
 * Favorite locations - Coming in 0.6.3 beta
 * Adding a nearest city feature to hurricane data - Coming in 0.6.3 beta
+* Previous locations - Coming either in 0.6.3 beta or 0.6.4 beta
 * Showing cache timings - Coming in 0.6.4 beta
 * Geolocating through a Geo IP service - Coming in 0.6.4 beta
 * PWS mode - Coming in 0.7 beta
-* Previous locations - Coming either in 0.6.3 beta or 0.6.4 beta
+* A universal updater (unzip a zip file) - Coming in 0.7.1 beta
 * Rounding for Termux users (and better compatibility in general) - TBD
 
 I estimate for these features to be completed in January 2018, but this estimate is not set in stone. I'm also thinking of new features to add to PyWeather.
