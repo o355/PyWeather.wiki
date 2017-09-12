@@ -19,4 +19,7 @@ PyWeather is tested fully on 4 platforms, and partially on 1 platform.
 ## The tests
 On each OS, PyWeather is tested by randomly selecting 20 US locations using the fake name generator on each OS.
 
-On each launch, all functions are tested.
+Each time, everything is tested in depth. If there are any bugs, a hotfix will get applied.
+
+## Other notes
+* The pip updater and auto installer is tested one time. The other times libraries are pre-installed.
