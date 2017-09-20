@@ -51,3 +51,10 @@ For some reason, geopy doesn't like some platforms, and using HTTPS. PyWeather 0
 Affects PyWeather 0.6.1 beta
 
 The cache isn't properly cleared out in 0.6.1 beta. This only leads to an error when fetching radar data for a zoom level after a cache clear, but on a second try, radar data is fetched. This issue has been fixed, and is in the 0.6.2 beta release.
+
+## Wind gusts do not exceed the wind speed when winds are extremely high in the forecast
+Affects all versions of PyWeather
+
+This occurs in the forecast, when the predicted wind speed is <100 mph. I presume that the wind gusts get limited to 100 mph.
+
+This can occur when you look up the weather for a place where a strong hurricane is making landfall over. **ahem** Maria & Puerto Rico **ahem**
