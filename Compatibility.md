@@ -18,7 +18,7 @@ Report an issue, with proof that PyWeather works on it. If an error occurs, make
 * 3.5.2 - Compatible (tested on Ubuntu 16.04 LTS)
 * 3.6.x - Compatible (tested on Windows 10/FreeNAS 11)
 * 3.5.3 - "Incompatible" (tested on Raspbian 9) - Was really slow loading pip, and didn't install geopy correctly even when it was properly installed. I need to investigate more.
-* 3.7 - "Incompatible" - Will test later.
+* 3.7 - "Incompatible" - Will test ~~later~~ when it comes out.
 
 ## Compatible with...
 * Windows 8.1 - No issues. Normal installs work. Auto library installer works most of the time.
