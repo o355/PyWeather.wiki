@@ -37,6 +37,54 @@ A: You can get a "rolling" idea of when a PyWeather release will be by looking a
 
 Nowadays, I'm adding more features to a release than older releases, and I'm doing more extensive QA testing for each release. As such, the time between releases is now increased.
 
-**Q: How can I contribute?**
+**Q: How can I contribute to PyWeather?**
 
-A: Read the CONTRIBUTING.md file.
+A: It's easy to help me with PyWeather. Even if you can't code Python, you can report bugs which tremendously help PyWeather. If you can code PyWeather, you can code in new features, or make minor changes that you feel is necessary.
+
+More info is in the CONTRIBUTING.md file in the .github folder.
+
+**Q: Should I use PyWeather during a severe storm?**
+
+A: No, but let me explain.
+
+Using PyWeather during normal weather is completely safe, so if you're checking the weather a few days out, it's fine.
+
+During severe thunderstorms, I'd consider PyWeather safe. However, if you're using PyWeather during a local tornado outbreak, local tsunamis, and a tropical system hitting your location, it's best advised to not use PyWeather.
+
+Even though PyWeather has an alert and radar system, I can't guarantee that you'll get this data in a timely fashion compared to emergency alerts pushed to your phone, or listening to local authorities that have the latest radar information.
+
+Moreover, PyWeather only has alerts data for the following countries:
+
+**North America**
+* The lower 48 US states, Alaska & neighboring islands, Hawaii, and Puerto Rico & neighboring US-claimed islands 
+* Canada
+
+**Europe**
+* Austria
+* Croatia
+* Denmark
+* Estonia
+* Finland
+* Germany
+* Iceland
+* Ireland
+* Italy
+* Latvia
+* Malta
+* Montenegro
+* Netherlands
+* Norway
+* Poland
+* Portugal
+* Serbia
+* Sweden
+
+In addition, PyWeather only has radar coverage for NWS/FAA WSR-88D sites. The NEXRAD WSR-88D system covers these areas with NWS/FAA-owned sites:
+* ~80% of the mainland US (east coast/mid US has good coverage, west coast has subpar coverage)
+* The southern border of Canada
+* The northern border of Mexico
+* ~40% of Alaska (southern alaska good coverage, northern alaska poor coverage)
+* Puerto Rico
+* Hawaii
+
+Basically this is to say that it's not a good idea to use PyWeather during severe storms that could threaten your life.
