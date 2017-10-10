@@ -23,7 +23,7 @@ Report an issue, with proof that PyWeather works on it. If an error occurs, make
 ## Compatible with...
 * Windows 8.1 - No issues. Normal installs work. Auto library installer works most of the time.
 * Windows 10 - No issues. Normal installs work. Auto library installer works most of the time.
-* Mac OS X 10.12 - No issues. Normal installs work, given the geocoder runs in HTTP mode. Auto library installer not tested.
+* Mac OS X 10.12 and 10.13 - No issues. Normal installs work, given the geocoder runs in HTTP mode. Auto library installer not tested.
 * Ubuntu 16.04 LTS (and any derivatives, e.g. Kubuntu, Lubuntu) - No issues. Normal installs work. Auto library installer fails 60% works 40%
 * Ubuntu 16.10 (and any derivatives, e.g. Kubuntu, Lubuntu) - No issues. Normal installs work. Auto library installer wasn't tested
 * Debian 8.7 (and likely other 8.x versions) - No issues. Normal installs work. Auto library installer should work
@@ -35,7 +35,7 @@ Report an issue, with proof that PyWeather works on it. If an error occurs, make
 * Termux for Android (versions 0.5.2 beta and above) - The updater doesn't work properly, and some variables aren't properly rounded. I am not planning to fix this, as it's an issue with Termux's Python environment, and I'm not going to specifically adapt PyWeather to Termux.
 
 ## Incompatible with...
-* Mac OS X 10.12 (versions 0.6 and below) - Geocoder won't operate due to HTTPS issues, and this may affect older OS X versions.
+* Mac OS X 10.12 and 10.13 (versions 0.6 and below) - Geocoder won't operate due to HTTPS issues, and this may affect older OS X versions.
 * Termux for Android (versions 0.5.1 and below) - Spits out a ton of HTTP errors.
 * FreeNAS 9.10 - Python 3 not available by default, and pkg seems to not be working.
 * Debian 6.0.10 on PPC - Don't ask why this is here. Python 3/pip3 probably aren't available.
