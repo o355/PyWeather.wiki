@@ -88,3 +88,25 @@ In addition, PyWeather only has radar coverage for NWS/FAA WSR-88D sites. The NE
 * Hawaii
 
 Basically this is to say that it's not a good idea to use PyWeather during severe storms that could threaten your life.
+
+**Q: How did PyWeather start? Is it going to be another one of those odd starting stories?**
+
+A: Yes! PyWeather was created in one of the most unusual ways possible. On January 9, it all begun, and I made a small script that showed the weather to be a show-off to people coming from a company to a small class in my school.
+
+PyWeather was launched that evening at 9:59pm EST, and 30-line version that only outputted the current conditions was shortly published to GitHub an hour later.
+
+I can hardly remember the start of PyWeather, but this was at a time where PyTerm was still the project I worked on the most, and I was still heavily working on it through January. After ditching the darksky.io library, I began to work with raw .json files, and the first edition of PyWeather that utilized this was published on January 22.
+
+PyWeather then again stalled for another few weeks, up to early February. However, it was around this time that I made the call to prioritize PyWeather over PyTerm, and PyTerm was effectively dead.
+
+I began to ramp up the development process of PyWeather starting on February 11. On February 22, PyWeather 0.2 beta was released, and I changed the readme of PyTerm's indev branch to say that I was prioritizing PyWeather over PyTerm. Official EoL was March 4.
+
+And that's how PyWeather got started. A project initially used to be a show-off hacked together in a night that I stuck with.
+
+**Q: When will PyWeather be done?**
+
+A: See the timeline page.
+
+**Q: Will PyWeather support Python 4 when it comes out?**
+
+A: It honestly depends. It's fun to look at Python 2 and 3, and how people who learned to use Python 2 still do, and people who learned to use Python 3 use Python 3. Since I'll want to keep working with Python for a long time, PyWeather will most likely get ported to Python 4.
