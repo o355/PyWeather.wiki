@@ -11,20 +11,23 @@ To run PyWeather, you'll need a system with Python 3 installed, and the ability 
 `pip`.
 If you see something, Python is in your PATH. Otherwise, reinstall Python, and be sure to select the option to add Python to your PATH.**
 
-At this point, if you plan on using PyWeather's automatic setup, you can stop here. If you plan on going the manual way, or would rather have all your libraries installed first, here are the necessary commands to perform the installs of necessary libraries:
+At this point, if you plan on using PyWeather's automatic setup, you can stop here. If you plan on going the manual way, or would rather have all your libraries installed first (recommended, sometimes the auto library installer fails and it's a confusing mess, here are the necessary commands to perform the installs of necessary libraries:
 
 ```
 pip3 install colorama
 pip3 install geopy
 pip3 install requests
+pip3 install halo
 ```
 
-If you get a permissions error when installing these packages, try setting the permissions for the entire Python libraries folder (1 folder up from what's displayed) so that you own it. Linux users can use this command:
-`sudo chmod -R yourusername /folder/path/displayed/`
+If you get a permissions error when installing a library on a UNIX-based system (OS X, Linux, BSD), you'll want to follow these instructions:
+* Find what folder is having issues with permissions.
+* Use the command `sudo chown -R <username> <folder>`, where `<username>` is your username, and `<folder>` is the folder shown in the command prompt.
+* Try reinstalling the library.
+
+If the instructions above still don't work, attempt to use the command, but go up one folder from what's outputted.
 
 If the `pip3` command doesn't work for you, try using `pip` instead. Some odd Python setups replace `pip3` with `pip`, something that annoys me.
-
-(you know how `python` is associated with python 2.7, and `python3` is associated with 3.6? how come `pip` gets associated with 3.6, and then `pip3` is associated with 3.6 too? `pip` by default should be associated with 2.7! /rant ends)
 
 # Setup Methods
 PyWeather has two setup methods. Going the manual way, or going the not-so-manual way.
@@ -32,15 +35,13 @@ PyWeather has two setup methods. Going the manual way, or going the not-so-manua
 ## Automatic Setup
 PyWeather has an automatic setup script, that does most the hard work for you (including the installation of libraries).
 
-**Termux users: You'll most likely have to use the command `pip install requests` before launching PyWeather Setup, as you'll run into an error early in the program. Error checking for the requests package should arrive in 0.6.1 beta.**
-
-To launch the script, you can either double-click, or run `python3 setup.py` in the base directory of PyWeather in a command prompt.
+To launch the script, you can either double-click `setup.py`, or run `python3 setup.py` in the base directory of PyWeather in a command prompt. For double-click users, at most exit points an enter to continue prompt is shown.
 
 **For people running unusual Python setups: If `python3` doesn't work, try using `python` instead. If you run into an error, post the traceback as an issue.**
 
 After that, PyWeather Setup guides you through obtaining an API key, configuring PyWeather, and doing all that fun stuff.
 
-Once you're done, go ahead and run pyweather.py. Enjoy the weather! If you ran into an issue, don't be afraid to report your issue. I'm not a mean person, and I'll help you out to the best that I can.
+Once you're done, go ahead and run pyweather.py. Enjoy the weather! If you ran into an issue, don't be afraid to report your issue.
 
 ## Manual Setup
 If you like driving manual cars, or like challenging yourself, the manual setup is a little more challenging.
@@ -59,6 +60,6 @@ Got that API key? Good. Put that in a file called `apikey.txt`, and put it in yo
 
 That's it! Enjoy PyWeather.
 
-**Sidenote: All configuration options are available in config.ini, available in the `storage` folder. A config readme is also provided, with detailed information about what each config option does.**
+**Sidenote: All configuration options are available in config.ini, available in the `storage` folder.**
 
 If you run into an error during the manual setup, make sure you report the error, be it your fault, or a bug in the coding. I'd really like to know so I can refine PyWeather. Report an issue, especially with the full error!
