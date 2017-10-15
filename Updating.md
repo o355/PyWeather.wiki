@@ -1,6 +1,6 @@
 Typing updater instructions aren't fun in the release notes each time. Instead, please refer to this document on how to update PyWeather. Please also read up on specific updating instructions, at the bottom of the document.
 
-**Latest PyWeather version: 0.6.1 beta**
+**Latest PyWeather version: 0.6.2 beta**
 
 ## Updating PyWeather 0.6 beta or above to a version of PyWeather 0.6 beta and above
 (e.g. 0.6 beta -> 0.7 beta)
@@ -10,14 +10,14 @@ Please exactly type these commands as such when purely updating with Git, and pr
 ```
 cd <pyweather folder> (ignore if you're in PyWeather's folder)
 git stash (ignore if you're 100% sure you made zero local changes, but do this just in case)
-git checkout 0.6.1-beta
-python3 configupdate.py
+git checkout 0.6.2-beta
+python3 (or python) configupdate.py
 ```
 
 Afterwards, PyWeather should be updated to the latest version.
 
 **PyWeather Updater users (Git method):**
-Let PyWeather Updater function normally. If it fails, execute configupdate.py, as usually the updater fails at that point.
+Please refrain from using the updater. The updater is extremely broken, and will be replaced in 0.6.4 beta. Unless you know what you're doing, DO NOT use the updater.
 
 **Zip users/PyWeather Updater users (Zip method):**
 Unzip all files over existing files. Execute configupdate.py.
