@@ -11,7 +11,7 @@ Since 0.6 beta and above requires using configupdate.py to 100% update PyWeather
 
 In 0.6.1 beta, I forgot to remove the versioninfo.txt file, which caused the updater to fail on the configupdate script, and in general.
 
-In 0.6.2 beta, the updater fails due to a bad print statement. All of this chaos should be fixed by 0.6.3 beta, and I'll move on to a universal updater starting with 0.6.4 beta. 
+In 0.6.2 beta, the updater fails due to a bad print statement. All of this chaos might get fixed by 0.6.3 beta, but the git updater will get fully removed in 0.6.4 beta.
 
 ## PyWeather options not being selectable by words
 Affects PyWeather 0.2 beta - PyWeather 0.5.2.1 beta
@@ -61,4 +61,4 @@ Affects all versions of PyWeather
 
 This occurs in the forecast, when the predicted wind speed is <100 mph. I presume that the wind gusts get limited to 100 mph.
 
-This can occur when you look up the weather for a place where a strong hurricane is making landfall over. **ahem** Maria & Puerto Rico **ahem**
+This can occur when you look up the weather for a place where a strong hurricane is making landfall over.
