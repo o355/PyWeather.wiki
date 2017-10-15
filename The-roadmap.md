@@ -33,16 +33,20 @@ However, these features still need to get added:
 
 I estimate for these features to be completed in March 2018, but this may extend outwards to mid-2018.
 
-## The cleanup phase - Should be completed in mid-late 2018
+## The cleanup phase - Should be completed in late 2018
 Following the extra stuff phase, I'll be cleaning up my code. This basically means using PyCharm to fix up messy code, and conforming to PEP 8 standards.
 
 I'll also get around to changing all logger.warn statements to logger.warning, since logger.warn is getting depreciated, eventually.
 
-During this stage, I may intend to add rounding for compatibility with some platforms like Termux.
+During this stage, I may intend to add rounding for compatibility with some platforms like Termux, but this is TBD.
+
+I expect this stage to be completed in late 2018, but as always, this date is not set in stone. This might extend out to early 2019, especially if I want to add universal rounding.
 
 After this, PyWeather 1.0 is released.
 
-## Constant updates - Past early-2018
-After the cleanup phase, PyWeather is practically done. PyWeather 1.0 would have been released, and I'll continue to issue bug fixes, add new features that could be of value to PyWeather, and make minor changes from one release to another.
+## Constant updates - 4 years after PyWeather 1.0 is released.
+After PyWeather 1.0 is released, I'll continue to fix bugs and add new features to PyWeather as I see fit. This is especially true if Wunderground decides to implement new API types (allergy information, etc), or make API changes that break PyWeather.
 
-I'll also make sure that PyWeather is compatible with Python 4, whenever it comes out. After this, I'll start working on other projects.
+Feature/bug updates will go on for 2-3 years after PyWeather is released. After 4 years, PyWeather will receive no bug fixes.
+
+Python 4 support is currently planned, but depends on when the port is released. I won't be porting PyWeather to Python 4 if it isn't released by late 2023 or early 2024.
