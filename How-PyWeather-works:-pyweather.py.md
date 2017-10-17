@@ -1,6 +1,13 @@
-**Warning: Watch your step! This document is incomplete.**
+**Warning: Watch your step! This document is incomplete. I'm attempting to type up 5 sections/day of detailed documentation**
 
 If you're wondering how PyWeather works out of plain curiosity, or for working on pull requests, you've come to the right place. PyWeather has multiple "sections" of code that do different things. When reading the main script, `pyweather.py`, you'll see comments indicating each section of PyWeather. Let's begin!
+
+**A few important comments:**
+At any point where you'll see `<>`, that indicates a point where a thing is variable. As an example...
+
+`apikey = <APIKEY>.`
+
+In this example, `<APIKEY>` is referring to the user's API key, which we'll say is `12345`. The `<>` denote the variable strings, and aren't actually in the real code. As a wrap up, `apikey` is `12345`, from the block of code above. Hope this makes sense.
 
 ## Section 0 - The license
 Arrays start at 0, so we'll start here. This area is to show a condensed version of the GNU GPL v3 license that PyWeather uses. Another beta code notice is also provided.
@@ -37,6 +44,6 @@ To check if a user has a valid configuration file, I use some clever tricks to g
 I use a broad `except` error here, but this will be changed. Anywhom, the code will catch the configuration error, and will ask to have the configuration file provisioned.
 
 ## Section 5 - Load the config file
-Right now, this section of code is a mess. It's one gigantic try/except block, and it loads about 30 configuration options. We set certain variables to `config.get<type>('<SECTION>', <KEY>)`. <type> is optional, and it's mostly used to ensure what we're loading is a boolean, float, or int. Otherwise, an error is thrown. `SECTION` and `KEY` are used to locate what option we're loading.
+Right now, this section of code is a mess. It's one gigantic try/except block, and it loads about 30 configuration options. We set certain variables to `config.get<type>('<SECTION>', <KEY>)`. `<type>` is optional, and it's mostly used to ensure what we're loading is a boolean, float, or int. Otherwise, an error is thrown. `<SECTION>` and `<KEY>` are used to locate what option we're loading.
 
 If loading one configuration option fails, the code in the `except` block will set all variables that pertain to the config file to their defaults. A block of text is printed to the user, along with the traceback of the error. At this point, we don't know if the user had tracebacks on in their config file, so we print it regardless. 
