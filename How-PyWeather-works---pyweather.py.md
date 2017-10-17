@@ -24,7 +24,7 @@ More libraries are imported, and I'll explain the different libraries below:
 With all the libraries imported, we can continue!
 
 ## Section 2 - Load the versioninfo.txt file
-You'll find this around PyWeather. This section will attempt to load the version identifier for the user. The version identifier is used throughout PyWeather, and is a small .txt file containing what version of PyWeather the user is running.
+You'll find this block of code around PyWeather. This section will attempt to load the version identifier for the user. The version identifier is used throughout PyWeather, and is a small .txt file containing what version of PyWeather the user is running.
 
 If the file can't be loaded, we erase the file (`open('updater//versioninfo.txt', 'w').close()`), and make a new one with the present version.
 
