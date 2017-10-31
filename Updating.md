@@ -16,11 +16,11 @@ python3 (or python) configupdate.py
 
 Afterwards, PyWeather should be updated to the latest version.
 
-**PyWeather Updater users (Git method):**
-Please refrain from using the updater. The updater is extremely broken, and will be replaced in 0.6.4 beta. Unless you know what you're doing, DO NOT use the updater.
+**PyWeather Updater users (Git method, 0.6.2 beta and below):**
+Please refrain from using the updater. The updater was broken for a long time, and I just gave up on trying to fix the Git updater for automatic updaters. A new universal updater will be introduced in 0.6.4 beta.
 
 **Zip users/PyWeather Updater users (Zip method):**
-Unzip all files over existing files. Execute configupdate.py.
+Stop PyWeather, Unzip all files over existing files. Execute configupdate.py.
 
 ## Updating PyWeather 0.5.2.1 beta or below to PyWeather 0.6 beta and above
 (e.g. 0.5 beta -> 0.7 beta)
