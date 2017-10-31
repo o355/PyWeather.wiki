@@ -1,4 +1,4 @@
-**Warning: Watch your step! This document is incomplete. I'm attempting to type up 5 sections/day of detailed documentation**
+**Warning: Watch your step! This document will be complete after 0.6.3 beta is released.**
 
 If you're wondering how PyWeather works out of plain curiosity, or for working on pull requests, you've come to the right place. PyWeather has multiple "sections" of code that do different things. When reading the main script, `pyweather.py`, you'll see comments indicating each section of PyWeather. Let's begin!
 
