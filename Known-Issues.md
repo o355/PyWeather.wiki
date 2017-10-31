@@ -62,3 +62,8 @@ Affects all versions of PyWeather
 This occurs in the forecast, when the predicted wind speed is <100 mph. I presume that the wind gusts get limited to 100 mph.
 
 This can occur when you look up the weather for a place where a strong hurricane is making landfall over.
+
+## Precipitation data in inches for the day in detailed current information is improperly formatted in the parenthesis for cm data.
+Affects all PyWeather versions
+
+This is an issue with Wunderground's API overspacing the variable, especially at 0 cm. I may release a fix eventually.
