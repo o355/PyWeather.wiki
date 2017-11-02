@@ -30,6 +30,7 @@ However, these features still need to get added:
 * Wunderground Webcam images - Coming in 0.6.4 beta
 * A universal updater (unzip a zip file) - Coming in either 0.6.4 beta or 0.6.5 beta
 * Making PyWeather into a .exe for Windows users - Coming in 0.6.5 beta
+* Rewriting hurricane data (it's currently a hot mess and needs to be recoded for better reliability) - Coming in either 0.6.5 beta or 0.6.6 beta
 
 I estimate for these features to be completed in March 2018, but this may extend outwards to mid-2018.
 
