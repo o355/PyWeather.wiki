@@ -1,6 +1,6 @@
 I get commonly asked, why use PyWeather over other weather services online? It's time to compare PyWeather's speed against using other online services.
 
-The tests below were conducted using Chrome 61, PyWeather 0.6.3 beta-indev, all on the same connection. Ad blockers were disabled. 
+The tests below were conducted using Chrome 61, PyWeather 0.6.3 beta, all on the same connection. Ad blockers were disabled. 
 
 Shortcuts are defined as having a shortcut to PyWeather.py on the desktop, and a Chrome shortcut on the desktop and a bookmark to each site.
 
@@ -10,3 +10,5 @@ The favorite locations feature was used with Wunderground and AccuWeather. The W
 
 **Services used: AccuWeather, The Weather Channel, Wunderground**
 
+
+it's coming ONCE 0.6.3 beta is released.
