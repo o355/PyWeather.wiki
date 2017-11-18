@@ -2,6 +2,15 @@ A lot of known issues are present in PyWeather. These issues are here, as they'r
 
 If you're reporting an issue, make sure that the issue you're reporting isn't here.
 
+## A hurricane in hurricane data is duplicated (occurs when there's one hurricane)
+Affects PyWeather 0.6.2 beta and above
+
+I've recently noticed that WU has an API issue where hurricanes are duplicated, and this mostly occurs when there is only one hurricane.
+
+I've contacted Wunderground about this API issue, and I may implement a fix in the event this isn't fixed.
+
+If by some reason Wunderground decides to never fix this issue, PyWeather 0.6.2 beta & 0.6.3 beta will have this issue with hurricane data.
+
 ## PyWeather's Git update option failing
 Affects PyWeather 0.5.2 beta - PyWeather 0.6.2 beta
 
