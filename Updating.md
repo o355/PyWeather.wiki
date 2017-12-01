@@ -2,8 +2,8 @@ Typing updater instructions aren't fun in the release notes each time. Instead, 
 
 **Latest PyWeather version: 0.6.2 beta**
 
-## Updating PyWeather 0.6 beta or above to a version of PyWeather 0.6 beta and above
-(e.g. 0.6 beta -> 0.7 beta)
+## Updating PyWeather 0.6 beta or above to a version of PyWeather 0.6 beta and below
+(e.g. 0.6 beta -> 0.6.3 beta)
 
 **Git users:**
 Please exactly type these commands as such when purely updating with Git, and presumably, a UNIX command line.
