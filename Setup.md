@@ -30,7 +30,13 @@ If the instructions above still don't work, attempt to use the command, but go u
 If the `pip3` command doesn't work for you, try using `pip` instead. Some odd Python setups replace `pip3` with `pip`, something that annoys me.
 
 # Setup Methods
-PyWeather has two setup methods. Going the manual way, or going the not-so-manual way.
+PyWeather has two setup methods. Going the manual way, or going the not-so-manual way. Make sure that at this point you've already downloaded the latest version of PyWeather from the releases tab, or downloaded it through Git. You can download PyWeather with Git as such:
+
+```
+git clone https://github.com/o355/pyweather.git ./pyweather
+cd pyweather
+git checkout 0.6.3-beta
+```
 
 ## Automatic Setup
 PyWeather has an automatic setup script, that does most the hard work for you (including the installation of libraries).
