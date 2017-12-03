@@ -1,8 +1,8 @@
 Typing updater instructions aren't fun in the release notes each time. Instead, please refer to this document on how to update PyWeather. Please also read up on specific updating instructions, at the bottom of the document.
 
-**Latest PyWeather version: 0.6.2 beta**
+**Latest PyWeather version: 0.6.3 beta**
 
-## Updating PyWeather 0.6 beta or above to a version of PyWeather 0.6 beta and below
+## Updating PyWeather 0.6 beta or above to a version of PyWeather 0.6 beta and and above
 (e.g. 0.6 beta -> 0.6.3 beta)
 
 **Git users:**
