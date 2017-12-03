@@ -2,7 +2,7 @@ A lot of known issues are present in PyWeather. These issues are here, as they'r
 
 If you're reporting an issue, make sure that the issue you're reporting isn't here.
 
-## A hurricane in hurricane data is duplicated (occurs when there's one hurricane)
+## A hurricane in hurricane data is duplicated
 Affects PyWeather 0.6.2 beta and above
 
 I've recently noticed that WU has an API issue where hurricanes are duplicated, and this mostly occurs when there is only one hurricane.
