@@ -19,29 +19,26 @@ The initial implementation started with version 0.2 beta, and completed with ver
 ## The remaining features - Should be finished by March 2018
 
 Once all the initial features are coded in, I'll begin to code in extra stuff that I wanted to code into PyWeather. At this point, this is what's completed:
-* Geolocating through a GeoIP service - Done, coming in 0.6.3 beta
-* PWS mode - Done, coming in 0.6.3 beta
+* Geolocating through a GeoIP service
+* PWS mode
+* Favorite locations
+* Nearest city for hurricane data
+* Cache timings
 
 However, these features still need to get added:
-* Favorite locations - Coming in 0.6.3 beta
-* Adding a nearest city feature to hurricane data - Coming in 0.6.3 beta
-* Showing cache timings - Coming in 0.6.3 beta
 * Previous locations - Coming in 0.6.4 beta
-* Wunderground Webcam images - Coming in 0.6.4 beta
 * A universal updater (unzip a zip file) - Coming in either 0.6.4 beta or 0.6.5 beta
-* Making PyWeather into a .exe for Windows users - Coming in 0.6.5 beta
-* Rewriting hurricane data (it's currently a hot mess and needs to be recoded for better reliability) - Coming in either 0.6.5 beta or 0.6.6 beta
+* Airport data - Coming in 0.6.4 beta
+* The weather on Mars...for some reason? - Coming in 0.6.4 beta
 
 I estimate for these features to be completed in March 2018, but this may extend outwards to mid-2018.
 
-## The cleanup phase - Should be completed in late 2018
-Following the extra stuff phase, I'll be cleaning up my code. This basically means using PyCharm to fix up messy code, and conforming to PEP 8 standards.
+## The cleanup phase - Should be completed in late 2018/early 2019
+Following the extra stuff phase, I'll be cleaning up my code. This basically means using PyCharm to fix up messy code, adding additional comments and conforming to PEP 8 standards. I'll also take the time to implement proper Termux rounding, along with seeing about how I can deal with OSes that don't have a degree symbol in the Terminal.
 
-I'll also get around to changing all logger.warn statements to logger.warning, since logger.warn is getting depreciated, eventually.
+In addition, I'll also be refining PyWeather's UI, which would include trimming down how many lines of text are printed (which will be mostly solved when trying to keep line character counts under 79), and determining an optimal amount of iterations of weather to be printed depending on screen size and other factors.
 
-During this stage, I may intend to add rounding for compatibility with some platforms like Termux, but this is TBD.
-
-I expect this stage to be completed in late 2018, but as always, this date is not set in stone. This might extend out to early 2019, especially if I want to add universal rounding.
+This phase will take some time, and will be exclusively under 0.7.x beta releases, and will be separated out.
 
 After this, PyWeather 1.0 is released.
 
@@ -50,4 +47,10 @@ After PyWeather 1.0 is released, I'll continue to fix bugs and add new features 
 
 Feature/bug updates will go on for 2-3 years after PyWeather is released. After 4 years, PyWeather will receive no bug fixes.
 
-Python 4 support is currently planned, but depends on when the port is released. I won't be porting PyWeather to Python 4 if it isn't released by late 2023 or early 2024.
+Python 4 support is currently planned, but it all depends on a few factors:
+* When would required libraries get supported for Python 4
+* How well would PyWeather work without any changes and how much work is needed
+* When would Python 4 be released
+
+## The follow up to PyWeather
+I've been thinking about making a Wunderground API wrapper for Python 3, and this would likely be the successor to PyWeather. I'll have to see how I'll go about doing this.
