@@ -1,30 +1,76 @@
 Welcome to the PyWeather Updater API version 2 documentation.
 
+# Purpose
+The PyWeather Updater API is designed to be a future-proof, extensive information system that allows for future branches and more information later down the line, all while maintaining compatibility with any API version.
+
+# Changelog
+* v2.0.1 - Added md5, sha1, and sha256 sums
+* v2.0 - Initial release
+
 # Info
 The info section stores information about the API.
 
-apiversion: Shows the API version (type: str)
+apiversion: Shows the API version (type: str, 2.0+)
 
-documentation: Shows the documentation URL for the API. (type: str)
+documentation: Shows the documentation URL for the API. (type: str, 2.0+)
 
-# Branch
+# branch
 This is the starting section of the different release branches, stable and RC.
 
-## Stable
+## stable
 This section stores information about the stable release branch of PyWeather.
 
-latestbuild: The latest build number (type: int)
+latestbuild: The latest build number (type: int, 2.0+)
 
-latestversion: The latest version in text format (type: str)
+latestversion: The latest version in text format (type: str, 2.0+)
 
-latestversiontag: The latest version in Git tag format (type: str)
+latestversiontag: The latest version in Git tag format (type: str, 2.0+)
 
-latesturl: The download URL for the latest version in the stable branch (type: str)
+latesturl: The download URL for the latest version in the stable branch (type: str, 2.0+)
 
-latestfilename: The filename of the .zip for the latest version in the stable branch (type: str)
+latestfilename: The filename of the .zip for the latest version in the stable branch (type: str, 2.0+)
 
-extractdirectory: The directory that the contents of PyWeather are stored in the latest .zip. (type: str)
+extractdirectory: The directory that the contents of PyWeather are stored in the latest .zip. (type: str, 2.0+)
 
-releasedate: The release date of the latest stable version of PyWeather (type: str)
+releasedate: The release date of the latest stable version (type: str, 2.0+)
 
-size: The size of the .zip file of the latest version of PyWeather (type: str)
+size: The size of the .zip file of the latest version (type: str, 2.0+)
+
+releasenotesurl: The URL of the release notes for the latest stable version (type: str, 2.0+)
+
+md5sum: The MD5 sum for the stable .zip (type: str, 2.0.1+)
+
+sha1sum: The SHA-1 sum for the stable .zip (type: str, 2.0.1+)
+
+sha256sum: The SHA-256 sum for the stable .zip (type: str, 2.0.1+)
+
+## rc
+This section stores information about the rc release branch of PyWeather.
+
+rcrelease: Indicates if the release info stated in ['branch']['rc'] is an rc build (type: boolean, 2.0+)
+
+stablerelease: Indicates if the release info stated in ['branch']['rc'] is a stable build (type: boolean, 2.0+)
+
+latestbuild: The latest build number (type: float, 2.0+)
+
+latestversion: The latest version in text format (type: str, 2.0+)
+
+latestversiontag: The latest version in Git tag format (type: str, 2.0+)
+
+latesturl: The download URL for the latest version in the rc branch (type: str, 2.0+)
+
+latestfilename: The filename of the .zip for the latest version in the rc branch (type: str, 2.0+)
+
+extractdirectory: The directory that the contents of PyWeather are stored in the latest .zip. (type: str, 2.0+)
+
+releasedate: The release date of the latest rc version (type: str, 2.0+)
+
+size: The size of the .zip file of the latest version (type: str, 2.0+)
+
+releasenotesurl: The URL of the release notes for the latest rc version (type: str, 2.0+)
+
+md5sum: The MD5 sum for the rc .zip (type: str, 2.0.1+)
+
+sha1sum: The SHA-1 sum for the rc .zip (type: str, 2.0.1+)
+
+sha256sum: The SHA-256 sum for the rc .zip (type: str, 2.0.1+)
