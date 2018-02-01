@@ -1,6 +1,6 @@
 "I mean I've got more data types than wttr.in so ¯\\(ツ)/¯"
 
-(https://www.reddit.com/r/coolgithubprojects/comments/74fcz8/pyweather_because_checking_the_weather_in_a/dnyg660/)
+([https://www.reddit.com/r/coolgithubprojects/comments/74fcz8/pyweather_because_checking_the_weather_in_a/dnyg660/](Original comment))
 
 **Please note: I'm not hating on the other projects listed here, and I respect the software that the developers listed here have made.**
 
