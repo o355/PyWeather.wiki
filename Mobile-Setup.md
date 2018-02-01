@@ -6,7 +6,7 @@ Python isn't the best platform to make mobile programs on. You can most certainl
 ## Android phones
 Android users, you have it easy thanks to Termux and it's widgets feature.
 
-(video coming soon)
+(video coming never)
 
 If you want to follow manual instructions, here's how:
 
