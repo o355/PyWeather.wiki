@@ -4,7 +4,8 @@ Welcome to the PyWeather Updater API version 2 documentation.
 The PyWeather Updater API is designed to be a future-proof, extensive information system that allows for future branches and more information later down the line, all while maintaining compatibility with any API version.
 
 # Changelog
-* v2.0.1 - Added md5, sha1, and sha256 sums
+* v2.0.2 - Added next version release date (February 1, 2018)
+* v2.0.1 - Added md5, sha1, and sha256 sums (January 31, 2018)
 * v2.0 - Initial release
 
 # Info
@@ -33,6 +34,8 @@ latestfilename: The filename of the .zip for the latest version in the stable br
 extractdirectory: The directory that the contents of PyWeather are stored in the latest .zip. (type: str, 2.0+)
 
 releasedate: The release date of the latest stable version (type: str, 2.0+)
+
+nextversionreleasedate: The release date of the next stable version (type: str, 2.0.2+)
 
 size: The size of the .zip file of the latest version (type: str, 2.0+)
 
@@ -64,6 +67,8 @@ latestfilename: The filename of the .zip for the latest version in the rc branch
 extractdirectory: The directory that the contents of PyWeather are stored in the latest .zip. (type: str, 2.0+)
 
 releasedate: The release date of the latest rc version (type: str, 2.0+)
+
+nextversionreleasedate: The release date of the next rc version (type: str, 2.0.2+)
 
 size: The size of the .zip file of the latest version (type: str, 2.0+)
 
