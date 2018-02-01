@@ -1,6 +1,6 @@
 Beginning with 0.6.4 beta, release candidates will soon come to fruition. You'll be able to test the latest PyWeather releases before anyone else!
 
-**This information is currently useless until January 2018.**
+**This information is currently useless until March 2018.**
 
 Before we get started, here's some information you'll want to know about RCs.
 
@@ -31,13 +31,30 @@ git fetch
 git checkout 0.6.4-beta-rc# (where # represents RC release number)
 ```
 
-RC releases require no configuration file changes when you're jumping from RC release to RC release.
+RC releases generally require no configuration file changes when you're jumping from RC release to RC release, but it's better to run configupdate.py anyways.
 
 ## Updating from a normal version of PyWeather to a release candidate
-Do the same thing as above. You'll just want to run configupdate.py as well.
+If you're coming from 0.6 - 0.6.3 beta, you'll want to download the latest RC release .zip file in the releases tab, and extract its contents. Run `configupdate.py` after that.
+
+If you're using git:
+
+```
+git fetch
+git checkout 0.6.4-beta-rc# (where # represents RC release number)
+```
+
+Change the version number as needed. The releases tab also shows the release tag as well.
 
 ## Updating from a release candidate to a normal version of PyWeather
-Do the same thing as above!
+Use the integrated PyWeather updater. If you're using git:
+
+```
+git fetch
+git checkout 0.6.4-beta (or whatever release you're upgrading to)
+```
+
+There shouldn't be any config changes, but do run configupdate.py just in case.
+
 
 ## General guidelines for RCs and using them
 RCs are a fun way to get access to new PyWeather features before it hits the mainstream releases.
