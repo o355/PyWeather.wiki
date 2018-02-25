@@ -4,7 +4,7 @@ Welcome to the PyWeather Updater API version 2 documentation.
 The PyWeather Updater API is designed to be a future-proof, extensive information system that allows for future branches and more information later down the line, all while maintaining compatibility with any API version.
 
 # Changelog
-* v2.1.1 - Added dirless file size information (releasing February 7, 2018)
+* v2.1.1 - Added dirless file size information (February 7, 2018)
 * v2.1 - Added dirless file information (February 6, 2018)
 * v2.0.2 - Added next version release date (February 1, 2018)
 * v2.0.1 - Added md5, sha1, and sha256 sums (January 31, 2018)
