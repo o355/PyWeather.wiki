@@ -33,9 +33,9 @@ A: Q: Why are you so lazy?
 
 **Q: When will the next version of PyWeather release?**
 
-A: You can get a "rolling" idea of when a PyWeather release will be by looking at the changelog. However, I push much less frequently to GitHub than I use to, so keep that in mind.
+A: You can get a "rolling" idea of when a PyWeather release will be by looking at issues and seeing what's getting done and what's not.
 
-Nowadays, I'm adding more features to a release than older releases, and I'm doing more extensive QA testing for each release. As such, the time between releases is now increased.
+Nowadays, I'm adding more features to a release than older releases, I'm doing more extensive QA testing for each release, and I don't work on PyWeather as much as I use to. As such, the time between releases is now increased.
 
 **Q: How can I contribute to PyWeather?**
 
