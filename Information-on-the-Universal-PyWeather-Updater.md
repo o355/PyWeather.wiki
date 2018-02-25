@@ -13,6 +13,6 @@ Some changes from the old updater:
 * Instead of using Git for updates, now a small (usually under 1 MB) .zip is downloaded and extracted. In 99% of cases, this part takes just a few seconds.
 * `configupdate.py` is still the backbone of config updates.
 * The old .zip download method is still available with a config option.
-* The updater depends more on the updater API, which may be of concern to people. However, the API is only depended on when listing the user available branches to use. You can still change the branch in the config file manually regardless of whether the API is available or not.
+* The updater depends more on the updater API, which may be of concern to people. However, the API is only used for checking for updates, and to list API branches when a user requests to change their branch. In addition, the API is used when opening the branch selection menu to validate if the user is on a branch that exists, but does not impede functionality.
 
 We hope that these changes improve your experience when updating PyWeather. If you'd like to suggest a change or improvement, please consider making an issue report here on GitHub.
