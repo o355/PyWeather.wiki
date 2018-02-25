@@ -45,6 +45,8 @@ nextversionreleasedate: The release date of the next stable version (type: str, 
 
 size: The size of the .zip file of the latest version (type: str, 2.0+)
 
+dirlesssize: The size of the dirless .zip file of the latest version (type: str, 2.1.1+)
+
 releasenotesurl: The URL of the release notes for the latest stable version (type: str, 2.0+)
 
 md5sum: The MD5 sum for the stable .zip (type: str, 2.0.1+)
@@ -87,6 +89,8 @@ releasedate: The release date of the latest rc version (type: str, 2.0+)
 nextversionreleasedate: The release date of the next rc version (type: str, 2.0.2+)
 
 size: The size of the .zip file of the latest version (type: str, 2.0+)
+
+dirlesssize: The size of the dirless .zip file of the latest version (type: str, 2.1.1+)
 
 releasenotesurl: The URL of the release notes for the latest rc version (type: str, 2.0+)
 
