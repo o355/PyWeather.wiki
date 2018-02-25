@@ -49,15 +49,15 @@ A: No, but let me explain.
 
 Using PyWeather during normal weather is completely safe, so if you're checking the weather a few days out, it's fine.
 
-During severe thunderstorms, I'd consider PyWeather safe. However, if you're using PyWeather during a local tornado outbreak, local tsunamis, and a tropical system hitting your location, it's best advised to not use PyWeather.
+During severe thunderstorms, PyWeather is pretty safe to use. However, if you're using PyWeather during a weather event that could cause damage to life and limb (tornado outbreaks, tsunamis, tropical storms, you get the idea), **DO NOT USE PYWEATHER**.
 
-Even though PyWeather has an alert and radar system, I can't guarantee that you'll get this data in a timely fashion compared to emergency alerts pushed to your phone, or listening to local authorities that have the latest radar information.
+Even though PyWeather has an alert and radar system, I can't guarantee that you'll get this data in a timely fashion compared to emergency alerts pushed to your phone, or listening to local authorities that have the latest weather information.
 
 Moreover, PyWeather only has alerts data for the following countries:
 
 **North America**
 * The lower 48 US states, Alaska & neighboring islands, Hawaii, and Puerto Rico & neighboring US-claimed islands 
-* Canada
+* Canada (during a QA session I got a Canadian weather alert, but do not guarantee that you'll get alerts for Canadian locations)
 
 **Europe**
 * Austria
@@ -87,7 +87,7 @@ In addition, PyWeather only has radar coverage for NWS/FAA WSR-88D sites. The NE
 * Puerto Rico
 * Hawaii
 
-Basically this is to say that it's not a good idea to use PyWeather during severe storms that could threaten your life.
+PyWeather is meant to check the weather for fun. In a severe weather scenario, don't use PyWeather.
 
 **Q: How did PyWeather start? Is it going to be another one of those odd starting stories?**
 
