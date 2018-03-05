@@ -4,6 +4,7 @@ Welcome to the PyWeather Updater API version 2 documentation.
 The PyWeather Updater API is designed to be a future-proof, extensive information system that allows for future branches and more information later down the line, all while maintaining compatibility with any API version.
 
 # Changelog
+* v2.1.2 - Added depreciated branch information (March 4, 2018)
 * v2.1.1 - Added dirless file size information (February 7, 2018)
 * v2.1 - Added dirless file information (February 6, 2018)
 * v2.0.2 - Added next version release date (February 1, 2018)
@@ -22,6 +23,8 @@ This is the starting section of the different release branches, stable and RC.
 
 ## stable
 This section stores information about the stable release branch of PyWeather.
+
+depreciated: Flags if the branch is depreciated (type: bool, 2.1.2+)
 
 latestbuild: The latest build number (type: int, 2.0+)
 
@@ -63,6 +66,8 @@ sha256sum-dirless: The SHA256 sum for the stable dirless .zip (type: str, 2.1+)
 
 ## rc
 This section stores information about the rc release branch of PyWeather.
+
+depreciated: Flags if the branch is depreciated (type: bool, 2.1.2+)
 
 rcrelease: Indicates if the release info stated in ['branch']['rc'] is an rc build (type: boolean, 2.0+)
 
