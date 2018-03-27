@@ -2,7 +2,7 @@
 
 For those wanting a more detailed, and less error-prone way to set up PyWeather, you can follow the instructions here.
 
-**These instructions assume you have PyWeather 0.6 beta. For older versions, you're on your own.**
+**These instructions assume you have PyWeather 0.6.3 beta. For older versions, you're on your own.**
 
 ## Dependencies
 To run PyWeather, you'll need a system with Python 3 installed, and the ability to install libraries with pip. Nearly every Python setup should be able to do this.
@@ -50,7 +50,7 @@ After that, PyWeather Setup guides you through obtaining an API key, configuring
 Once you're done, go ahead and run pyweather.py. Enjoy the weather! If you ran into an issue, don't be afraid to report your issue.
 
 ## Manual Setup
-If you like driving manual cars, or like challenging yourself, the manual setup is a little more challenging.
+If you want to entirely bypass the automatic setup script, you can go ahead and set up PyWeather manually.
 
 **Experienced users only. If you find yourself getting stuck at any point, or don't like the complexity, you can always go the automatic way.**
 
