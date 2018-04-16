@@ -2,14 +2,19 @@ A lot of known issues are present in PyWeather. These issues are here, as they'r
 
 If you're reporting an issue, make sure that the issue you're reporting isn't here.
 
+## After opening the radar GUI, when exiting an error is thrown
+Affects PyWeathee 0.6 beta and above on Linux (confirmed on KDE neon)
+
+When opening the radar GUI and exiting on KDE neon, an error is thrown from tkinter. From what I can understand this is an issue with tkinter or appJar, the GUI library that's in use. 
+
+Investigations into the issue are underway.
+
 ## A hurricane in hurricane data is duplicated
 Affects PyWeather 0.6.2 beta and above
 
-I've recently noticed that WU has an API issue where hurricanes are duplicated, and this mostly occurs when there is only one hurricane.
+Wunderground has the tendency to duplicate hurricane data in their API. I contacted them in late 2017 but the issue was never fixed.
 
-I've contacted Wunderground about this API issue, and I may implement a fix in the event this isn't fixed.
-
-If by some reason Wunderground decides to never fix this issue, PyWeather 0.6.2 beta & 0.6.3 beta will have this issue with hurricane data.
+A fix to prevent duplicate data from showing will be implemented in 1.0.0.
 
 ## PyWeather's Git update option failing
 Affects PyWeather 0.5.2 beta - PyWeather 0.6.2 beta
@@ -20,7 +25,9 @@ Since 0.6 beta and above requires using configupdate.py to 100% update PyWeather
 
 In 0.6.1 beta, I forgot to remove the versioninfo.txt file, which caused the updater to fail on the configupdate script, and in general.
 
-In 0.6.2 beta, the updater fails due to a bad print statement. All of this chaos might get fixed by 0.6.3 beta, but the git updater will get fully removed in 0.6.4 beta.
+In 0.6.2 beta, the updater fails due to a bad print statement. 
+
+To resolve this issue, the PyWeather Universal Updater is under development, and will be released with PyWeather 1.0.0.
 
 ## PyWeather options not being selectable by words
 Affects PyWeather 0.2 beta - PyWeather 0.5.2.1 beta
@@ -37,11 +44,11 @@ Affects PyWeather 0.2 beta - PyWeather 0.5.1 beta
 When PyWeather 0.5.2 beta was released, I ended up switching to the `requests` library. This does drastically improve reliability when fetching API data. On some Python setups, you might need to manually install the `requests` library.
 
 ## Some PIP libraries not being able to install during setup
-Affects PyWeather 0.2 beta - PyWeather 0.5.1 beta
+Affects all versions of PyWeather
 
-When doing normal PIP installs, some libraries tend to fail to install on some platforms.
+Doing PIP installs in the setup script has always been finicky, and the root install option didn't really help.
 
-This was solved by adding a fallback method to installing with sudo. 90% of the time, these installer errors are caused by bad permissions.
+It's recommended to install additional PIP libraries before the setup process on Linux, but should be done on all platforms anyways. A lot of failures occur on Linux from bad permissions.
 
 ## PyWeather can't boot when key validation is off
 Affects PyWeather 0.5.2 beta
@@ -56,9 +63,11 @@ This is an issue with Wunderground's API. I've continued to try and improve thes
 However, these checks can't possibly check for every possible bit of invalid data. If you come across a bad check, please, please report the bug. In the bug report, please also report the location you inputted for the bug to come up. Make sure that you don't post a location any more detailed than "City, State, Country", unless ABSOLUTELY necessary.
 
 ## SSL errors with the geolocator
-Affects PyWeather 0.2 beta to PyWeather 0.6.0.1 beta on some platforms
+Affects PyWeather 0.2 beta to PyWeather 0.6.0.1 beta on some platforms (mostly macOS)
 
-For some reason, geopy doesn't like some platforms, and using HTTPS. PyWeather 0.6.1 has a temporary workaround, with an HTTP/HTTPS version. PyWeather 0.6.2 beta will solve this issue, by adding better error detection for SSL issues, and letting users decide the scheme they want to use.
+For some reason, geopy can't use an HTTPS scheme on some platforms, and caused massive issues. PyWeather 0.6.1 has a temporary workaround, with an HTTP/HTTPS version. The issue is fully solved in 0.6.2 beta.
+
+This issue mainly occurred on macOS.
 
 ## PyWeather's radar cache not properly clearing out
 Affects PyWeather 0.6.1 beta
