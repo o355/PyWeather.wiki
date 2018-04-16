@@ -10,7 +10,7 @@ Please exactly type these commands as such when purely updating with Git, and pr
 ```
 cd <pyweather folder> (ignore if you're in PyWeather's folder)
 git stash (ignore if you're 100% sure you made zero local changes, but do this just in case)
-git checkout 0.6.2-beta
+git checkout 0.6.3-beta
 python3 (or python) configupdate.py
 ```
 
@@ -23,7 +23,7 @@ Please refrain from using the updater. The updater was broken for a long time, a
 Stop PyWeather, Unzip all files over existing files. Execute configupdate.py.
 
 ## Updating PyWeather 0.5.2.1 beta or below to PyWeather 0.6 beta and above
-(e.g. 0.5 beta -> 0.7 beta)
+(e.g. 0.5 beta -> 0.6.3 beta)
 
 **Git users:**
 Please exactly type in the commands as such when purely updating with Git, and presumably, a UNIX command line.
@@ -34,6 +34,7 @@ cd <one directory above pyweather's directory> (e.g. if pyweather is in ~/pyweat
 rm -rf pyweather
 git clone https://github.com/o355/pyweather.git --depth=1
 cd pyweather
+git checkout 0.6.3-beta
 python3 setup.py
 Reference your API key in the file you made earlier when completing setup.
 ```
