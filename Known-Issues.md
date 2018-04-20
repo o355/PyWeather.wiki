@@ -3,9 +3,9 @@ A lot of known issues are present in PyWeather. These issues are here, as they'r
 If you're reporting an issue, make sure that the issue you're reporting isn't here.
 
 ## After opening the radar GUI, when exiting an error is thrown
-Affects PyWeathee 0.6 beta and above on Linux (confirmed on KDE neon)
+Affects PyWeather 0.6 beta and above on Linux (confirmed on KDE neon)
 
-When opening the radar GUI and exiting on KDE neon, an error is thrown from tkinter. From what I can understand this is an issue with tkinter or appJar, the GUI library that's in use. 
+When opening the radar GUI and exiting on KDE neon, an error is thrown from tkinter. To fix this, make sure you upgrade to the latest version of appJar. It's fixed in version 0.9.2.
 
 Investigations into the issue are underway.
 
