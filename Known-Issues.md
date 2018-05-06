@@ -2,12 +2,17 @@ A lot of known issues are present in PyWeather. These issues are here, as they'r
 
 If you're reporting an issue, make sure that the issue you're reporting isn't here.
 
+## PyWeather Setup crashes when attempting to install or update PIP libraries
+Affects all versions of PyWeather
+
+pip 10.0 decided to do away with the usage of internal usage of pip. This means that whenever you try to install or upgrade pip libraries during PyWeather Setup, everything crashes.
+
+This issue will be fixed in PyWeather 1.0.0.
+
 ## After opening the radar GUI, when exiting an error is thrown
 Affects PyWeather 0.6 beta and above on Linux (confirmed on KDE neon)
 
 When opening the radar GUI and exiting on KDE neon, an error is thrown from tkinter. To fix this, make sure you upgrade to the latest version of appJar. It's fixed in version 0.9.2.
-
-Investigations into the issue are underway.
 
 ## A hurricane in hurricane data is duplicated
 Affects PyWeather 0.6.2 beta and above
