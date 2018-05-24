@@ -55,6 +55,12 @@ A: It's not really slacking off, it's just that I have a lot of other things to 
 
 Oh, and school. That's also a thing. 
 
+**Q: Why do you use appJar instead of native tkinter?**
+
+A: From my observations, tkinter is A LOT harder to work with than appJar. appJar is still something to wrangle with, but it's a lot easier than tkinter, and I have experience with it.
+
+In future projects I'll likely use tkinter instead of appJar, but for this project it's a watered down version of tkinter for now.
+
 **Q: When will PyWeather be done?**
 
 A: See the timeline page.
