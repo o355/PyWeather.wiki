@@ -1,9 +1,9 @@
 Welcome to the PyWeather Updater API version 2 documentation.
 
 # Warning
-The API is currently in development, and is not expected to be used in production until late 2018.
+The updater API is about to undergo a complete rewrite, and a lot of things will change.
 
-It goes without saying that you probably shouldn't use this API until it's used in production. 
+Versioning will reset back to v2.0.0 as the API is not in production at this time.
 
 # Purpose
 The PyWeather Updater API is designed to be a future-proof, extensive information system that allows for future branches and more information later down the line, all while maintaining compatibility with any API version.
