@@ -25,7 +25,7 @@ Report an issue, with proof that PyWeather works on it. If an error occurs, make
 * IDLE for Python 3 - Tested by @creepersbane. Auto library installer should work. It was reported that geopy wouldn't install, but it was a bug at the time of testing where I had bad code preventing the auto-install of Geopy.
 
 ## Somewhat compatible with...
-* Termux for Android (versions 0.5.2 beta and above) - While PyWsather does work with Termux, there are various issues with API key reads, variables not being rounded, and other various issues. PyWeather 1.0.0 aims to fix most bugs with Termux compatibility
+* Termux for Android (versions 0.5.2 beta and above) - While PyWeather does work with Termux, there are various issues with API key reads, variables not being rounded, and other various issues. PyWeather 1.0.0 aims to fix most bugs with Termux compatibility
 
 ## Incompatible with...
 * Mac OS X 10.12 and 10.13 (versions 0.6 and below) - Geocoder won't operate due to HTTPS issues, and this may affect older OS X versions.
