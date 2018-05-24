@@ -16,7 +16,7 @@ The initial implementation is the stage in which the features I originally assoc
 
 The initial implementation started with version 0.2 beta, and completed with version 0.6.2 beta.
 
-## The remaining features - Should be finished by March 2018
+## The remaining features - Should be finished by the end of 2018
 
 Once all the initial features are coded in, I'll begin to code in extra stuff that I wanted to code into PyWeather. At this point, this is what's completed:
 * Geolocating through a GeoIP service
@@ -26,14 +26,17 @@ Once all the initial features are coded in, I'll begin to code in extra stuff th
 * Cache timings
 
 However, these features still need to get added:
-* Previous locations - Coming in 0.6.4 beta
-* A universal updater (unzip a zip file) - Coming in either 0.6.4 beta or 0.6.5 beta
-* Airport data - Coming in 0.6.4 beta
-* The weather on Mars...for some reason? - Coming in 0.6.4 beta
+* Previous locations - Coming in v1.0.2
+* A universal updater (unzip a zip file) - Coming in v1.0.0
+* Airport data - Coming in v1.0.0
+* Picking a new radar location - Coming in v1.0.2
+* Full HTTPS support - Coming in v1.0.0
 
-I estimate for these features to be completed in March 2018, but this may extend outwards to mid-2018.
+In addition, I'm aiming for full Termux compatibility by v1.0.1.
 
-## The cleanup phase - Should be completed in late 2018/early 2019
+I estimate for these features to be completed in 2018.
+
+## The cleanup phase - Should be completed in early 2019
 Following the extra stuff phase, I'll be cleaning up my code. This basically means using PyCharm to fix up messy code, adding additional comments and conforming to PEP 8 standards. I'll also take the time to implement proper Termux rounding, along with seeing about how I can deal with OSes that don't have a degree symbol in the Terminal.
 
 In addition, I'll also be refining PyWeather's UI, which would include trimming down how many lines of text are printed (which will be mostly solved when trying to keep line character counts under 79), and determining an optimal amount of iterations of weather to be printed depending on screen size and other factors.
